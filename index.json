@@ -1,5 +1,5 @@
 {
-"generated": 1796207404,
+"generated": 1796208751,
 "playlists": [
 {
 "name": "PET reading",
@@ -27,76 +27,111 @@
 "videos": [
 {
 "id": "celeritas_prs",
-"title": "Eight pull requests Daniel Chahine made to Celeritas",
-"dur": 370.4,
-"v": "5cf535e7be21",
-"size": 16612078,
-"src": "https://explainers-media.daniel-chahine004.workers.dev/celeritas_prs/5cf535e7be21.mp4",
-"thumb": "https://explainers-media.daniel-chahine004.workers.dev/celeritas_prs/5cf535e7be21.jpg",
-"small": "https://explainers-media.daniel-chahine004.workers.dev/celeritas_prs/d59175ee6919-s.mp4",
+"title": "Thirteen pull requests Daniel Chahine made to Celeritas",
+"dur": 581.5,
+"v": "3dff8d59d592",
+"size": 25583434,
+"src": "https://explainers-media.daniel-chahine004.workers.dev/celeritas_prs/3dff8d59d592.mp4",
+"thumb": "https://explainers-media.daniel-chahine004.workers.dev/celeritas_prs/3dff8d59d592.jpg",
+"small": "https://explainers-media.daniel-chahine004.workers.dev/celeritas_prs/dcab1f1bbc47-s.mp4",
 "issue": 75,
 "notes": 0,
 "added": 1796207404,
-"updated": 1796207404,
+"updated": 1796208751,
 "reels": [
-"r0-5cf535e7be21.jpg",
-"r1-5cf535e7be21.jpg",
-"r2-5cf535e7be21.jpg",
-"r3-5cf535e7be21.jpg",
-"r4-5cf535e7be21.jpg",
-"r5-5cf535e7be21.jpg",
-"r6-5cf535e7be21.jpg",
-"r7-5cf535e7be21.jpg",
-"r8-5cf535e7be21.jpg",
-"r9-5cf535e7be21.jpg",
-"r10-5cf535e7be21.jpg",
-"av-5cf535e7be21.jpg"
+"r0-3dff8d59d592.jpg",
+"r1-3dff8d59d592.jpg",
+"r2-3dff8d59d592.jpg",
+"r3-3dff8d59d592.jpg",
+"r4-3dff8d59d592.jpg",
+"r5-3dff8d59d592.jpg",
+"r6-3dff8d59d592.jpg",
+"r7-3dff8d59d592.jpg",
+"r8-3dff8d59d592.jpg",
+"r9-3dff8d59d592.jpg",
+"r10-3dff8d59d592.jpg",
+"r11-3dff8d59d592.jpg",
+"r12-3dff8d59d592.jpg",
+"r13-3dff8d59d592.jpg",
+"r14-3dff8d59d592.jpg",
+"r15-3dff8d59d592.jpg",
+"r16-3dff8d59d592.jpg",
+"r17-3dff8d59d592.jpg",
+"av-3dff8d59d592.jpg"
 ],
-"vtt": "https://explainers-media.daniel-chahine004.workers.dev/celeritas_prs/5cf535e7be21.vtt",
+"vtt": "https://explainers-media.daniel-chahine004.workers.dev/celeritas_prs/3dff8d59d592.vtt",
 "chapters": [
 [
 "Intro",
 0.0
 ],
 [
+"P1 intro",
+33.284
+],
+[
+"Mie dir",
+51.868
+],
+[
+"Gamma light",
+84.785
+],
+[
+"Fresnel TM",
+114.619
+],
+[
+"Crash geom",
+150.236
+],
+[
+"Build fix",
+186.853
+],
+[
+"Cher issue",
+208.303
+],
+[
 "Loop",
-30.667
+235.187
 ],
 [
 "Scint",
-52.451
+260.971
 ],
 [
 "Reflect",
-89.251
+297.771
 ],
 [
 "One point",
-131.685
+340.205
 ],
 [
 "Long step",
-162.969
+371.489
 ],
 [
 "Delta cut",
-205.636
+414.156
 ],
 [
 "Cos clamp",
-232.686
+441.206
 ],
 [
 "Near z",
-266.403
+474.923
 ],
 [
 "Geom fail",
-307.153
+515.673
 ],
 [
 "Recap",
-333.987
+542.507
 ]
 ],
 "paper": null,
