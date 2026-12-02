@@ -1,5 +1,5 @@
 {
-"generated": 1795859040,
+"generated": 1796207404,
 "playlists": [
 {
 "name": "PET reading",
@@ -25,6 +25,83 @@
 }
 ],
 "videos": [
+{
+"id": "celeritas_prs",
+"title": "Eight pull requests Daniel Chahine made to Celeritas",
+"dur": 370.4,
+"v": "5cf535e7be21",
+"size": 16612078,
+"src": "https://explainers-media.daniel-chahine004.workers.dev/celeritas_prs/5cf535e7be21.mp4",
+"thumb": "https://explainers-media.daniel-chahine004.workers.dev/celeritas_prs/5cf535e7be21.jpg",
+"small": "https://explainers-media.daniel-chahine004.workers.dev/celeritas_prs/d59175ee6919-s.mp4",
+"issue": 75,
+"notes": 0,
+"added": 1796207404,
+"updated": 1796207404,
+"reels": [
+"r0-5cf535e7be21.jpg",
+"r1-5cf535e7be21.jpg",
+"r2-5cf535e7be21.jpg",
+"r3-5cf535e7be21.jpg",
+"r4-5cf535e7be21.jpg",
+"r5-5cf535e7be21.jpg",
+"r6-5cf535e7be21.jpg",
+"r7-5cf535e7be21.jpg",
+"r8-5cf535e7be21.jpg",
+"r9-5cf535e7be21.jpg",
+"r10-5cf535e7be21.jpg",
+"av-5cf535e7be21.jpg"
+],
+"vtt": "https://explainers-media.daniel-chahine004.workers.dev/celeritas_prs/5cf535e7be21.vtt",
+"chapters": [
+[
+"Intro",
+0.0
+],
+[
+"Loop",
+30.667
+],
+[
+"Scint",
+52.451
+],
+[
+"Reflect",
+89.251
+],
+[
+"One point",
+131.685
+],
+[
+"Long step",
+162.969
+],
+[
+"Delta cut",
+205.636
+],
+[
+"Cos clamp",
+232.686
+],
+[
+"Near z",
+266.403
+],
+[
+"Geom fail",
+307.153
+],
+[
+"Recap",
+333.987
+]
+],
+"paper": null,
+"sources": []
+},
 {
 "id": "diff_optics_engine",
 "title": "LuMOS: a differentiable model of light response in monolithic scintillators, validated…",
