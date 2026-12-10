@@ -1,5 +1,5 @@
 {
-"generated": 1796208751,
+"generated": 1796929192,
 "playlists": [
 {
 "name": "PET reading",
@@ -28,38 +28,38 @@
 {
 "id": "celeritas_prs",
 "title": "Thirteen pull requests Daniel Chahine made to Celeritas",
-"dur": 581.5,
-"v": "3dff8d59d592",
-"size": 25583434,
-"src": "https://explainers-media.daniel-chahine004.workers.dev/celeritas_prs/3dff8d59d592.mp4",
-"thumb": "https://explainers-media.daniel-chahine004.workers.dev/celeritas_prs/3dff8d59d592.jpg",
-"small": "https://explainers-media.daniel-chahine004.workers.dev/celeritas_prs/dcab1f1bbc47-s.mp4",
+"dur": 580.3,
+"v": "ec4f16e72929",
+"size": 49961659,
+"src": "https://explainers-media.daniel-chahine004.workers.dev/celeritas_prs/ec4f16e72929.mp4",
+"thumb": "https://explainers-media.daniel-chahine004.workers.dev/celeritas_prs/ec4f16e72929.jpg",
+"small": "https://explainers-media.daniel-chahine004.workers.dev/celeritas_prs/96ad033a9c76-s.mp4",
 "issue": 75,
 "notes": 0,
 "added": 1796207404,
-"updated": 1796208751,
+"updated": 1796929192,
 "reels": [
-"r0-3dff8d59d592.jpg",
-"r1-3dff8d59d592.jpg",
-"r2-3dff8d59d592.jpg",
-"r3-3dff8d59d592.jpg",
-"r4-3dff8d59d592.jpg",
-"r5-3dff8d59d592.jpg",
-"r6-3dff8d59d592.jpg",
-"r7-3dff8d59d592.jpg",
-"r8-3dff8d59d592.jpg",
-"r9-3dff8d59d592.jpg",
-"r10-3dff8d59d592.jpg",
-"r11-3dff8d59d592.jpg",
-"r12-3dff8d59d592.jpg",
-"r13-3dff8d59d592.jpg",
-"r14-3dff8d59d592.jpg",
-"r15-3dff8d59d592.jpg",
-"r16-3dff8d59d592.jpg",
-"r17-3dff8d59d592.jpg",
-"av-3dff8d59d592.jpg"
+"r0-ec4f16e72929.jpg",
+"r1-ec4f16e72929.jpg",
+"r2-ec4f16e72929.jpg",
+"r3-ec4f16e72929.jpg",
+"r4-ec4f16e72929.jpg",
+"r5-ec4f16e72929.jpg",
+"r6-ec4f16e72929.jpg",
+"r7-ec4f16e72929.jpg",
+"r8-ec4f16e72929.jpg",
+"r9-ec4f16e72929.jpg",
+"r10-ec4f16e72929.jpg",
+"r11-ec4f16e72929.jpg",
+"r12-ec4f16e72929.jpg",
+"r13-ec4f16e72929.jpg",
+"r14-ec4f16e72929.jpg",
+"r15-ec4f16e72929.jpg",
+"r16-ec4f16e72929.jpg",
+"r17-ec4f16e72929.jpg",
+"av-ec4f16e72929.jpg"
 ],
-"vtt": "https://explainers-media.daniel-chahine004.workers.dev/celeritas_prs/3dff8d59d592.vtt",
+"vtt": "https://explainers-media.daniel-chahine004.workers.dev/celeritas_prs/ec4f16e72929.vtt",
 "chapters": [
 [
 "Intro",
@@ -67,71 +67,71 @@
 ],
 [
 "P1 intro",
-33.284
+31.817
 ],
 [
 "Mie dir",
-51.868
+50.367
 ],
 [
 "Gamma light",
-84.785
+83.317
 ],
 [
 "Fresnel TM",
-114.619
+113.184
 ],
 [
 "Crash geom",
-150.236
+148.851
 ],
 [
 "Build fix",
-186.853
+185.501
 ],
 [
 "Cher issue",
-208.303
+206.968
 ],
 [
 "Loop",
-235.187
+233.818
 ],
 [
 "Scint",
-260.971
+259.618
 ],
 [
 "Reflect",
-297.771
+296.452
 ],
 [
 "One point",
-340.205
+338.936
 ],
 [
 "Long step",
-371.489
+370.27
 ],
 [
 "Delta cut",
-414.156
+412.987
 ],
 [
 "Cos clamp",
-441.206
+440.054
 ],
 [
 "Near z",
-474.923
+473.804
 ],
 [
 "Geom fail",
-515.673
+514.588
 ],
 [
 "Recap",
-542.507
+541.455
 ]
 ],
 "paper": null,
@@ -140,35 +140,35 @@
 {
 "id": "diff_optics_engine",
 "title": "LuMOS: a differentiable model of light response in monolithic scintillators, validated…",
-"dur": 516.0,
-"v": "2ad1a9e6b15a",
-"size": 68979344,
-"src": "https://explainers-media.daniel-chahine004.workers.dev/diff_optics_engine/2ad1a9e6b15a.mp4",
-"thumb": "https://explainers-media.daniel-chahine004.workers.dev/diff_optics_engine/2ad1a9e6b15a.jpg",
-"small": "https://explainers-media.daniel-chahine004.workers.dev/diff_optics_engine/9362623448c6-s.mp4",
+"dur": 518.5,
+"v": "f5d21516380d",
+"size": 69743633,
+"src": "https://explainers-media.daniel-chahine004.workers.dev/diff_optics_engine/f5d21516380d.mp4",
+"thumb": "https://explainers-media.daniel-chahine004.workers.dev/diff_optics_engine/f5d21516380d.jpg",
+"small": "https://explainers-media.daniel-chahine004.workers.dev/diff_optics_engine/5c64c822978d-s.mp4",
 "issue": 74,
 "notes": 0,
 "added": 1795859040,
-"updated": 1795859040,
+"updated": 1796929192,
 "reels": [
-"r0-2ad1a9e6b15a.jpg",
-"r1-2ad1a9e6b15a.jpg",
-"r2-2ad1a9e6b15a.jpg",
-"r3-2ad1a9e6b15a.jpg",
-"r4-2ad1a9e6b15a.jpg",
-"r5-2ad1a9e6b15a.jpg",
-"r6-2ad1a9e6b15a.jpg",
-"r7-2ad1a9e6b15a.jpg",
-"r8-2ad1a9e6b15a.jpg",
-"r9-2ad1a9e6b15a.jpg",
-"r10-2ad1a9e6b15a.jpg",
-"r11-2ad1a9e6b15a.jpg",
-"r12-2ad1a9e6b15a.jpg",
-"r13-2ad1a9e6b15a.jpg",
-"r14-2ad1a9e6b15a.jpg",
-"av-2ad1a9e6b15a.jpg"
+"r0-f5d21516380d.jpg",
+"r1-f5d21516380d.jpg",
+"r2-f5d21516380d.jpg",
+"r3-f5d21516380d.jpg",
+"r4-f5d21516380d.jpg",
+"r5-f5d21516380d.jpg",
+"r6-f5d21516380d.jpg",
+"r7-f5d21516380d.jpg",
+"r8-f5d21516380d.jpg",
+"r9-f5d21516380d.jpg",
+"r10-f5d21516380d.jpg",
+"r11-f5d21516380d.jpg",
+"r12-f5d21516380d.jpg",
+"r13-f5d21516380d.jpg",
+"r14-f5d21516380d.jpg",
+"av-f5d21516380d.jpg"
 ],
-"vtt": "https://explainers-media.daniel-chahine004.workers.dev/diff_optics_engine/2ad1a9e6b15a.vtt",
+"vtt": "https://explainers-media.daniel-chahine004.workers.dev/diff_optics_engine/f5d21516380d.vtt",
 "chapters": [
 [
 "Intro",
@@ -204,31 +204,31 @@
 ],
 [
 "Slice",
-286.964
+289.524
 ],
 [
 "Tiles",
-323.214
+325.774
 ],
 [
 "Events",
-347.798
+350.358
 ],
 [
 "Beam",
-375.498
+378.058
 ],
 [
 "Fitted",
-408.915
+411.475
 ],
 [
 "Errors",
-439.721
+442.281
 ],
 [
 "Recap",
-466.738
+469.298
 ]
 ],
 "paper": null,
