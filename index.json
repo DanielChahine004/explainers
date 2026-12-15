@@ -1,5 +1,5 @@
 {
-"generated": 1797370539,
+"generated": 1797373332,
 "playlists": [
 {
 "name": "PET reading",
@@ -28,30 +28,30 @@
 {
 "id": "pet_dose_model",
 "title": "How the analytical PET-to-dose model works, from the c12_pet_dose project's fact sheet",
-"dur": 367.5,
-"v": "5ba66df60a49",
-"size": 24129344,
-"src": "https://explainers-media.daniel-chahine004.workers.dev/pet_dose_model/5ba66df60a49.mp4",
-"thumb": "https://explainers-media.daniel-chahine004.workers.dev/pet_dose_model/5ba66df60a49.jpg",
-"small": "https://explainers-media.daniel-chahine004.workers.dev/pet_dose_model/fa7d0f4103f9-s.mp4",
+"dur": 379.6,
+"v": "bfe6974952f0",
+"size": 26709740,
+"src": "https://explainers-media.daniel-chahine004.workers.dev/pet_dose_model/bfe6974952f0.mp4",
+"thumb": "https://explainers-media.daniel-chahine004.workers.dev/pet_dose_model/bfe6974952f0.jpg",
+"small": "https://explainers-media.daniel-chahine004.workers.dev/pet_dose_model/2f3621825e3b-s.mp4",
 "issue": 76,
 "notes": 0,
 "added": 1797370539,
-"updated": 1797370539,
+"updated": 1797373332,
 "reels": [
-"r0-5ba66df60a49.jpg",
-"r1-5ba66df60a49.jpg",
-"r2-5ba66df60a49.jpg",
-"r3-5ba66df60a49.jpg",
-"r4-5ba66df60a49.jpg",
-"r5-5ba66df60a49.jpg",
-"r6-5ba66df60a49.jpg",
-"r7-5ba66df60a49.jpg",
-"r8-5ba66df60a49.jpg",
-"r9-5ba66df60a49.jpg",
-"av-5ba66df60a49.jpg"
+"r0-bfe6974952f0.jpg",
+"r1-bfe6974952f0.jpg",
+"r2-bfe6974952f0.jpg",
+"r3-bfe6974952f0.jpg",
+"r4-bfe6974952f0.jpg",
+"r5-bfe6974952f0.jpg",
+"r6-bfe6974952f0.jpg",
+"r7-bfe6974952f0.jpg",
+"r8-bfe6974952f0.jpg",
+"r9-bfe6974952f0.jpg",
+"av-bfe6974952f0.jpg"
 ],
-"vtt": "https://explainers-media.daniel-chahine004.workers.dev/pet_dose_model/5ba66df60a49.vtt",
+"vtt": "https://explainers-media.daniel-chahine004.workers.dev/pet_dose_model/bfe6974952f0.vtt",
 "chapters": [
 [
 "Emitters",
