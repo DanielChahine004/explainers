@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><script src="config.js?v=b2b96f8d"></script><script src="site.js?v=b2b96f8d"></script><script src="live.js?v=b2b96f8d" defer></script><link rel="alternate" type="application/rss+xml" title="Explainers" href="feed.xml"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" type="image/png" sizes="192x192" href="icon-192.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><script src="config.js?v=9d63339c"></script><script src="site.js?v=9d63339c"></script><script src="live.js?v=9d63339c" defer></script><link rel="alternate" type="application/rss+xml" title="Explainers" href="feed.xml"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" type="image/png" sizes="192x192" href="icon-192.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Explainers</title>
 <style>
 :root{--bg:#0e1015;--card:#171a21;--line:#262a33;--text:#e8e6e1;--mute:#9a9ca3;--acc:#e8915a}
@@ -58,7 +58,7 @@ h2{font-size:17px;margin:22px 0 10px;font-weight:600;cursor:pointer;user-select:
 <button id="cc" title="Captions (c)">CC</button><button id="qual"></button>
 <a id="paper" target="_blank" rel="noopener">Paper &#8599;</a>
 <button id="sbtn" title="Where the narration's facts come from in the paper (lit while one is being said)">Sources</button>
-<button id="nbtn" title="Note at this moment (n)">Note</button><button id="ntog">Notes</button></div>
+<button id="share" title="Share a link that opens this video">Share</button><button id="nbtn" title="Note at this moment (n)">Note</button><button id="ntog">Notes</button></div>
 <div id="pbody"><video id="vid" controls playsinline preload="metadata"></video><div id="capline" aria-live="off"></div>
 <div id="notes"><div class="hd"><b>Feedback</b><button id="nclose">Hide</button></div><div id="nlist"></div>
 <div id="nform"><div class="row"><span id="nat"></span></div>
@@ -214,14 +214,20 @@ document.addEventListener('keydown',e=>{const a=document.activeElement;
 function close(){nform.classList.remove('on');if(cur)save(cur.id,vid.currentTime);vid.pause();vid.removeAttribute('src');vid.load();player.classList.remove('on');cur=null;render()}
 document.getElementById('qual').onclick=()=>{small=!small;load(vid.currentTime)};
 document.getElementById('back').onclick=()=>history.back();
+// Share: the phone's share sheet where there is one, else the link is copied (#v=id opens this video, see refresh)
+document.getElementById('share').onclick=async()=>{if(!cur)return;const b=document.getElementById('share');
+  const url=location.origin+location.pathname+'#v='+encodeURIComponent(cur.id);
+  if(navigator.share){try{await navigator.share({title:cur.title,url})}catch(e){}return}
+  try{await navigator.clipboard.writeText(url);b.textContent='Link copied'}catch(e){prompt('Copy this link:',url);return}
+  setTimeout(()=>{b.textContent='Share'},2000)};
 window.onpopstate=()=>{if(cur)close()};
 vid.ontimeupdate=()=>{if(cur&&Math.floor(vid.currentTime)%5===0)save(cur.id,vid.currentTime)};
 vid.onended=()=>{if(!cur)return;save(cur.id,0);const n=next();if(n)play(n,curPl)};
 document.getElementById('q').oninput=render;
 async function refresh(){try{const [n,p]=SITE?await SITE.videos():await Promise.all([fetch('/api/videos').then(r=>r.json()),fetch('/api/playlists').then(r=>r.json())]);
   if(JSON.stringify([n,p])!==JSON.stringify([list,pls])){list=n;pls=p;if(!cur)render()}}catch(e){}
-  const m=location.hash.match(/^#v=([^&]+)&t=(\d+)/);   // from a reel's Full button: open that video at that moment
+  const m=location.hash.match(/^#v=([^&]+)(?:&t=(\d+))?/);   // a shared link (#v=id) or a reel's Full button (#v=id&t=s)
   if(m){const v=list.find(x=>x.id===decodeURIComponent(m[1]));history.replaceState(null,'',location.pathname);
-    if(v){save(v.id,+m[2]);play(v)}}}
+    if(v){if(m[2]!==undefined)save(v.id,+m[2]);play(v)}}}
 refresh();setInterval(()=>{refresh();if(cur&&!document.hidden&&document.activeElement!==ntext)loadNotes()},20000);window.addEventListener('hashchange',refresh);   // notes others leave appear within 20 s
 </script></body></html>
