@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>Explainers</title><link>https://danielchahine004.github.io/explainers/</link><description>Narrated explainer videos, as they are made and updated</description>
+<item><title>New: How the analytical PET-to-dose model works, from the c12_pet_dose project's fact sheet</title><link>https://danielchahine004.github.io/explainers/#v=pet_dose_model&amp;t=0</link><guid isPermaLink="false">pet_dose_model@5ba66df60a49</guid><pubDate>Tue, 15 Dec 2026 21:35:39 GMT</pubDate></item>
 <item><title>Updated: Thirteen pull requests Daniel Chahine made to Celeritas</title><link>https://danielchahine004.github.io/explainers/#v=celeritas_prs&amp;t=0</link><guid isPermaLink="false">celeritas_prs@ec4f16e72929</guid><pubDate>Thu, 10 Dec 2026 18:59:52 GMT</pubDate></item>
 <item><title>Updated: LuMOS: a differentiable model of light response in monolithic scintillators, validated…</title><link>https://danielchahine004.github.io/explainers/#v=diff_optics_engine&amp;t=0</link><guid isPermaLink="false">diff_optics_engine@f5d21516380d</guid><pubDate>Thu, 10 Dec 2026 18:59:52 GMT</pubDate></item>
 <item><title>Updated: Mathematical Theory of Stimulated Brillouin Scattering</title><link>https://danielchahine004.github.io/explainers/#v=sbs_theory&amp;t=0</link><guid isPermaLink="false">sbs_theory@8ba3157fe781</guid><pubDate>Mon, 23 Nov 2026 01:20:31 GMT</pubDate></item>
@@ -49,5 +50,4 @@
 <item><title>Updated: Deep Learning for PET Image Reconstruction</title><link>https://danielchahine004.github.io/explainers/#v=pet_dl_recon&amp;t=0</link><guid isPermaLink="false">pet_dl_recon@f7c0f6246268</guid><pubDate>Thu, 29 Oct 2026 02:59:13 GMT</pubDate></item>
 <item><title>Updated: Deep learning-based PET image denoising and reconstruction: a review</title><link>https://danielchahine004.github.io/explainers/#v=pet_dl_review&amp;t=0</link><guid isPermaLink="false">pet_dl_review@34a3eee1d296</guid><pubDate>Thu, 29 Oct 2026 02:51:30 GMT</pubDate></item>
 <item><title>New: Diffusion models for medical image reconstruction</title><link>https://danielchahine004.github.io/explainers/#v=pet_diffusion&amp;t=0</link><guid isPermaLink="false">pet_diffusion@ec0ac5a8902e</guid><pubDate>Wed, 28 Oct 2026 05:21:55 GMT</pubDate></item>
-<item><title>Updated: wt pet</title><link>https://danielchahine004.github.io/explainers/#v=wt_pet&amp;t=0</link><guid isPermaLink="false">wt_pet@7f83e43d41af</guid><pubDate>Wed, 28 Oct 2026 04:30:51 GMT</pubDate></item>
 </channel></rss>
