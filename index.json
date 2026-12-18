@@ -1,5 +1,5 @@
 {
-"generated": 1797564863,
+"generated": 1797571878,
 "playlists": [
 {
 "name": "PET reading",
@@ -26,33 +26,745 @@
 ],
 "videos": [
 {
+"id": "segmento",
+"title": "Segmento: Flexible In-Context Segmentation of 3D Biomedical Imaging Datasets",
+"dur": 466.6,
+"v": "f9c4de893b8c",
+"size": 28530865,
+"src": "https://explainers-media.daniel-chahine004.workers.dev/segmento/f9c4de893b8c.mp4",
+"thumb": "https://explainers-media.daniel-chahine004.workers.dev/segmento/f9c4de893b8c.jpg",
+"small": "https://explainers-media.daniel-chahine004.workers.dev/segmento/c906f839ffa1-s.mp4",
+"issue": 78,
+"notes": 0,
+"added": 1797571878,
+"updated": 1797571878,
+"reels": [
+"r0-f9c4de893b8c.jpg",
+"r1-f9c4de893b8c.jpg",
+"r2-f9c4de893b8c.jpg",
+"r3-f9c4de893b8c.jpg",
+"r4-f9c4de893b8c.jpg",
+"r5-f9c4de893b8c.jpg",
+"r6-f9c4de893b8c.jpg",
+"r7-f9c4de893b8c.jpg",
+"r8-f9c4de893b8c.jpg",
+"r9-f9c4de893b8c.jpg",
+"r10-f9c4de893b8c.jpg",
+"r11-f9c4de893b8c.jpg",
+"r12-f9c4de893b8c.jpg",
+"r13-f9c4de893b8c.jpg",
+"r14-f9c4de893b8c.jpg",
+"r15-f9c4de893b8c.jpg",
+"av-f9c4de893b8c.jpg"
+],
+"vtt": "https://explainers-media.daniel-chahine004.workers.dev/segmento/f9c4de893b8c.vtt",
+"chapters": [
+[
+"Intro",
+0.0
+],
+[
+"Rerun",
+35.5
+],
+[
+"Encode",
+57.834
+],
+[
+"Sample",
+78.901
+],
+[
+"Attend",
+99.035
+],
+[
+"Parallel",
+124.219
+],
+[
+"Train",
+145.436
+],
+[
+"Data",
+171.82
+],
+[
+"Synth",
+195.154
+],
+[
+"Accuracy",
+229.204
+],
+[
+"Cost",
+249.388
+],
+[
+"Tumor",
+287.188
+],
+[
+"Scribble",
+304.255
+],
+[
+"Warm",
+346.555
+],
+[
+"Weak",
+377.505
+],
+[
+"Recap",
+413.205
+]
+],
+"paper": {
+"cite": "Wong et al. · arXiv 2026",
+"url": "https://arxiv.org/abs/2612.18696"
+},
+"sources": [
+{
+"t": 0.36,
+"e": 17.79,
+"scene": "Intro",
+"cites": [
+[
+1,
+"scientists routinely image organisms",
+"quote"
+],
+[
+1,
+"arXiv:2612.18696v1 [eess.IV] 11 Dec 2026",
+"quote"
+],
+[
+1,
+"MIT Computer Science and Artificial Intelligence Laboratory",
+"quote"
+]
+]
+},
+{
+"t": 17.79,
+"e": 35.86,
+"scene": "Intro",
+"cites": [
+[
+1,
+"label segmentation on new images",
+"quote"
+],
+[
+2,
+"Given a few annotated examples (a context",
+"quote"
+],
+[
+1,
+"without requiring task-specific training.",
+"quote"
+]
+]
+},
+{
+"t": 35.86,
+"e": 58.17,
+"scene": "Rerun",
+"cites": [
+[
+2,
+"designed for binary targets and must",
+"quote"
+],
+[
+2,
+"be rerun for every label of interest",
+"quote"
+],
+[
+2,
+"press information about each label and underperform with",
+"quote"
+],
+[
+2,
+"large and diverse context sets",
+"quote"
+]
+]
+},
+{
+"t": 58.17,
+"e": 79.2,
+"scene": "Encode",
+"cites": [
+[
+3,
+"and is implemented as a U-Net. For each",
+"quote"
+],
+[
+3,
+"with dimension b for every voxel",
+"quote"
+],
+[
+3,
+"spatial features independently from",
+"quote"
+],
+[
+2,
+"per-voxel representations from the target and all context",
+"quote"
+]
+]
+},
+{
+"t": 79.2,
+"e": 99.37,
+"scene": "Sample",
+"cites": [
+[
+3,
+"context voxel features v ∈ R",
+"quote"
+],
+[
+4,
+"nc = 2048 voxels per label class, divided evenly among the",
+"quote"
+],
+[
+4,
+"context examples containing the label.",
+"quote"
+]
+]
+},
+{
+"t": 99.37,
+"e": 125.4,
+"scene": "Attend",
+"cites": [
+[
+3,
+"projects the output to a scalar label score",
+"quote"
+],
+[
+3,
+"then performs cross-attention using target embeddings",
+"quote"
+],
+[
+3,
+"normalized predictions",
+"quote"
+]
+]
+},
+{
+"t": 125.4,
+"e": 146.63,
+"scene": "Parallel",
+"cites": [
+[
+3,
+"processes all target voxels in parallel.",
+"quote"
+],
+[
+2,
+"removes the need for spatial alignment",
+"quote"
+],
+[
+2,
+"Non-local targets (e.g., lesions) break",
+"quote"
+]
+]
+},
+{
+"t": 146.63,
+"e": 173.06,
+"scene": "Train",
+"cites": [
+[
+4,
+"enabling training on over a hundred labels jointly.",
+"quote"
+],
+[
+4,
+"on K · 1024 randomly sampled target voxels per example,",
+"quote"
+],
+[
+4,
+"minimum of 5 target voxels per label in the target volume,",
+"quote"
+],
+[
+4,
+"N = 4 context examples from the remaining examples in",
+"quote"
+],
+[
+4,
+"Lseg is a hybrid Dice and cross-entropy loss with equal",
+"quote"
+],
+[
+4,
+"anatomix, a 3D network pre-trained on diverse synthetic",
+"quote"
+],
+[
+null,
+"3072 = 3 * 1024",
+"computed"
+]
+]
+},
+{
+"t": 173.06,
+"e": 196.33,
+"scene": "Data",
+"cites": [
+[
+4,
+"Segmento is trained on a collection of over 126,000 real 3D",
+"quote"
+],
+[
+4,
+"biomedical image examples from 159 datasets and 19,000",
+"quote"
+],
+[
+4,
+"including MRI, CT, PET, ultrasound, and microscopy",
+"quote"
+],
+[
+4,
+"We sample 80% of training batches from real data",
+"quote"
+],
+[
+4,
+"from real data and 20% from synthetic",
+"quote"
+]
+]
+},
+{
+"t": 196.33,
+"e": 230.1,
+"scene": "Synth",
+"cites": [
+[
+5,
+"needs N label maps in which every synthetic class has",
+"quote"
+],
+[
+5,
+"a consistent meaning.",
+"quote"
+],
+[
+5,
+"one real label class and draw N instances of it from",
+"quote"
+],
+[
+5,
+"of all N instances of class k at the same random position.",
+"quote"
+],
+[
+5,
+"using a K-component Gaussian Mixture Model (GMM)",
+"quote"
+],
+[
+5,
+"Brownian noise [168] to add texture.",
+"quote"
+]
+]
+},
+{
+"t": 230.1,
+"e": 250.32,
+"scene": "Accuracy",
+"cites": [
+[
+5,
+"Evaluation data. We evaluate on 13 datasets",
+"quote"
+],
+[
+5,
+"Fig. 4 shows that Segmento matches or outperforms the",
+"quote"
+],
+[
+5,
+"at all context set sizes across",
+"quote"
+],
+[
+5,
+"all methods improves with increasing context size.",
+"quote"
+],
+[
+5,
+"Fig. 4 curve ordering (nnU-Net above Segmento above the other methods)",
+"figure"
+]
+]
+},
+{
+"t": 250.32,
+"e": 288.12,
+"scene": "Cost",
+"cites": [
+[
+6,
+"1,024 points/class   94.6M   9.2 GiB   1.05 ± 0.30   68.7 ± 1.0",
+"quote"
+],
+[
+6,
+"8,192 points/class   94.6M   9.2 GiB   1.73 ± 0.85   69.9 ± 1.0",
+"quote"
+],
+[
+6,
+"all points/class   94.6M   19.2 GiB   145.96 ± 72.78   70.0 ± 1.1",
+"quote"
+],
+[
+6,
+"UniMedSeg [129]   29.1M   7.4 GiB   6.62 ± 6.57   63.4 ± 1.0",
+"quote"
+],
+[
+6,
+"nnU-Net [99]   30.7–43.5M   8.1 GiB   19.97 ± 27.03   85.4 ± 1.4",
+"quote"
+],
+[
+6,
+"training time (14 hours on average) is excluded.",
+"quote"
+],
+[
+6,
+"with a context size of 8 on an 80 GB A100.",
+"quote"
+],
+[
+null,
+"140 = 145.96 / 1.05",
+"computed"
+]
+]
+},
+{
+"t": 288.12,
+"e": 305.23,
+"scene": "Tumor",
+"cites": [
+[
+7,
+"Segmento segments pathology whose location and size vary across scans",
+"quote"
+],
+[
+7,
+"0.0   2.1   87.4",
+"quote"
+],
+[
+7,
+"Bottom: adrenal tumor segmentation on CT",
+"quote"
+]
+]
+},
+{
+"t": 305.23,
+"e": 347.51,
+"scene": "Scribble",
+"cites": [
+[
+2,
+"cisely the annotations practitioners hope to minimize.",
+"quote"
+],
+[
+6,
+"We simulate each scribble as a line between two",
+"quote"
+],
+[
+6,
+"random points on a random 2D slice that contains the label.",
+"quote"
+],
+[
+6,
+"creasing the number of context points",
+"quote"
+],
+[
+6,
+"Scribbling on 2048",
+"quote"
+],
+[
+6,
+"voxels per label equates to annotating 45% of foreground",
+"quote"
+],
+[
+6,
+"label voxels and 0.1% of background voxels on average.",
+"quote"
+],
+[
+6,
+"Results. With scribbles covering ≥1024 context voxels per",
+"quote"
+]
+]
+},
+{
+"t": 347.51,
+"e": 378.4,
+"scene": "Warm",
+"cites": [
+[
+7,
+"tation tools can refine imperfect predictions",
+"quote"
+],
+[
+6,
+"its predictions on some tasks fall short of",
+"quote"
+],
+[
+7,
+"with Segmento reduces the number of corrective clicks",
+"quote"
+],
+[
+7,
+"with one correction click sampled from the center",
+"quote"
+],
+[
+7,
+"The improvement over nnInteractive alone is greatest",
+"quote"
+],
+[
+31,
+"With correction clicks, fine-tuned",
+"quote"
+],
+[
+31,
+"Dice similar to fully-supervised models on 10",
+"quote"
+],
+[
+31,
+"out of 13 datasets",
+"quote"
+],
+[
+8,
+"Fig. 8b curves (fine-tuned, plain warm start, nnInteractive alone)",
+"figure"
+]
+]
+},
+{
+"t": 378.4,
+"e": 396.17,
+"scene": "Weak",
+"cites": [
+[
+8,
+"Multi-label training improves performance",
+"quote"
+],
+[
+8,
+"Synthetic training data significantly",
+"quote"
+],
+[
+8,
+"✓   ✓   ✓   128   4   69.9 ± 1.1",
+"quote"
+],
+[
+8,
+"✓   ✓   128   4   65.1 ± 1.0",
+"quote"
+],
+[
+8,
+"✓   ✓   ✓   128   [1, 4]   67.8 ± 1.2",
+"quote"
+]
+]
+},
+{
+"t": 396.17,
+"e": 414.14,
+"scene": "Weak",
+"cites": [
+[
+8,
+"Future work could further reduce this effort",
+"quote"
+],
+[
+8,
+"also struggles with extremely sparse",
+"quote"
+],
+[
+8,
+"contrast images where segmentation depends",
+"quote"
+],
+[
+8,
+"solute position and on tasks involving",
+"quote"
+],
+[
+null,
+"4.8 = 69.9 - 65.1",
+"computed"
+]
+]
+},
+{
+"t": 414.14,
+"e": 470.0,
+"scene": "Recap",
+"cites": [
+[
+1,
+"scientists routinely image organisms",
+"quote"
+],
+[
+1,
+"without requiring task-specific training.",
+"quote"
+],
+[
+4,
+"Segmento is trained on a collection of over 126,000 real 3D",
+"quote"
+],
+[
+4,
+"biomedical image examples from 159 datasets and 19,000",
+"quote"
+],
+[
+5,
+"Fig. 4 shows that Segmento matches or outperforms the",
+"quote"
+],
+[
+5,
+"We evaluate on 13 datasets",
+"quote"
+],
+[
+6,
+"1,024 points/class   94.6M   9.2 GiB   1.05 ± 0.30   68.7 ± 1.0",
+"quote"
+],
+[
+6,
+"can be replaced with scribbles without substantially sacrificing",
+"quote"
+],
+[
+31,
+"Dice similar to fully-supervised models on 10",
+"quote"
+],
+[
+31,
+"out of 13 datasets",
+"quote"
+],
+[
+8,
+"solute position and on tasks involving",
+"quote"
+],
+[
+8,
+"Future work could further reduce this effort",
+"quote"
+]
+]
+}
+]
+},
+{
 "id": "kerma_scorer",
 "title": "Calculation and Validation of KERMA Factors in a Customised Geant4 Primitive Scorer for…",
 "dur": 475.1,
-"v": "26fbce20a7f9",
-"size": 25290562,
-"src": "https://explainers-media.daniel-chahine004.workers.dev/kerma_scorer/26fbce20a7f9.mp4",
-"thumb": "https://explainers-media.daniel-chahine004.workers.dev/kerma_scorer/26fbce20a7f9.jpg",
-"small": "https://explainers-media.daniel-chahine004.workers.dev/kerma_scorer/7fe9dad35096-s.mp4",
+"v": "8aa4c9e4bebd",
+"size": 24069868,
+"src": "https://explainers-media.daniel-chahine004.workers.dev/kerma_scorer/8aa4c9e4bebd.mp4",
+"thumb": "https://explainers-media.daniel-chahine004.workers.dev/kerma_scorer/8aa4c9e4bebd.jpg",
+"small": "https://explainers-media.daniel-chahine004.workers.dev/kerma_scorer/f137b7d1e884-s.mp4",
 "issue": 77,
 "notes": 0,
 "added": 1797564863,
-"updated": 1797564863,
+"updated": 1797571878,
 "reels": [
-"r0-26fbce20a7f9.jpg",
-"r1-26fbce20a7f9.jpg",
-"r2-26fbce20a7f9.jpg",
-"r3-26fbce20a7f9.jpg",
-"r4-26fbce20a7f9.jpg",
-"r5-26fbce20a7f9.jpg",
-"r6-26fbce20a7f9.jpg",
-"r7-26fbce20a7f9.jpg",
-"r8-26fbce20a7f9.jpg",
-"r9-26fbce20a7f9.jpg",
-"r10-26fbce20a7f9.jpg",
-"av-26fbce20a7f9.jpg"
+"r0-8aa4c9e4bebd.jpg",
+"r1-8aa4c9e4bebd.jpg",
+"r2-8aa4c9e4bebd.jpg",
+"r3-8aa4c9e4bebd.jpg",
+"r4-8aa4c9e4bebd.jpg",
+"r5-8aa4c9e4bebd.jpg",
+"r6-8aa4c9e4bebd.jpg",
+"r7-8aa4c9e4bebd.jpg",
+"r8-8aa4c9e4bebd.jpg",
+"r9-8aa4c9e4bebd.jpg",
+"r10-8aa4c9e4bebd.jpg",
+"av-8aa4c9e4bebd.jpg"
 ],
-"vtt": "https://explainers-media.daniel-chahine004.workers.dev/kerma_scorer/26fbce20a7f9.vtt",
+"vtt": "https://explainers-media.daniel-chahine004.workers.dev/kerma_scorer/8aa4c9e4bebd.vtt",
 "chapters": [
 [
 "Intro",
