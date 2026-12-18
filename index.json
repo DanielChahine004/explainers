@@ -1,5 +1,5 @@
 {
-"generated": 1797392644,
+"generated": 1797564863,
 "playlists": [
 {
 "name": "PET reading",
@@ -25,6 +25,83 @@
 }
 ],
 "videos": [
+{
+"id": "kerma_scorer",
+"title": "Calculation and Validation of KERMA Factors in a Customised Geant4 Primitive Scorer for…",
+"dur": 475.1,
+"v": "26fbce20a7f9",
+"size": 25290562,
+"src": "https://explainers-media.daniel-chahine004.workers.dev/kerma_scorer/26fbce20a7f9.mp4",
+"thumb": "https://explainers-media.daniel-chahine004.workers.dev/kerma_scorer/26fbce20a7f9.jpg",
+"small": "https://explainers-media.daniel-chahine004.workers.dev/kerma_scorer/7fe9dad35096-s.mp4",
+"issue": 77,
+"notes": 0,
+"added": 1797564863,
+"updated": 1797564863,
+"reels": [
+"r0-26fbce20a7f9.jpg",
+"r1-26fbce20a7f9.jpg",
+"r2-26fbce20a7f9.jpg",
+"r3-26fbce20a7f9.jpg",
+"r4-26fbce20a7f9.jpg",
+"r5-26fbce20a7f9.jpg",
+"r6-26fbce20a7f9.jpg",
+"r7-26fbce20a7f9.jpg",
+"r8-26fbce20a7f9.jpg",
+"r9-26fbce20a7f9.jpg",
+"r10-26fbce20a7f9.jpg",
+"av-26fbce20a7f9.jpg"
+],
+"vtt": "https://explainers-media.daniel-chahine004.workers.dev/kerma_scorer/26fbce20a7f9.vtt",
+"chapters": [
+[
+"Intro",
+0.0
+],
+[
+"Recoil",
+41.884
+],
+[
+"Scorer",
+77.001
+],
+[
+"Channels",
+119.751
+],
+[
+"Photon",
+170.201
+],
+[
+"Setup",
+216.868
+],
+[
+"Photon check",
+253.818
+],
+[
+"Neutron check",
+295.102
+],
+[
+"Elements",
+349.602
+],
+[
+"Thermal",
+402.619
+],
+[
+"Recap",
+435.869
+]
+],
+"paper": null,
+"sources": []
+},
 {
 "id": "pet_dose_model",
 "title": "How the analytical PET-to-dose model works, from the c12_pet_dose project's fact sheet",
