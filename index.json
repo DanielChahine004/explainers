@@ -1,5 +1,5 @@
 {
-"generated": 1798087472,
+"generated": 1798088280,
 "playlists": [
 {
 "name": "PET reading",
@@ -25,6 +25,195 @@
 }
 ],
 "videos": [
+{
+"id": "celeritas_optical",
+"title": "Validation of Celeritas GPU optical photon transport for monolithic scintillation…",
+"dur": 366.2,
+"v": "170b99dd9cb6",
+"size": 24136199,
+"src": "https://explainers-media.daniel-chahine004.workers.dev/celeritas_optical/170b99dd9cb6.mp4",
+"thumb": "https://explainers-media.daniel-chahine004.workers.dev/celeritas_optical/170b99dd9cb6.jpg",
+"small": "https://explainers-media.daniel-chahine004.workers.dev/celeritas_optical/0444f4e5e2fe-s.mp4",
+"issue": 1,
+"notes": 0,
+"added": 1794493650,
+"updated": 1798088280,
+"reels": [
+"r0-170b99dd9cb6.jpg",
+"r1-170b99dd9cb6.jpg",
+"r2-170b99dd9cb6.jpg",
+"r3-170b99dd9cb6.jpg",
+"r4-170b99dd9cb6.jpg",
+"r5-170b99dd9cb6.jpg",
+"r6-170b99dd9cb6.jpg",
+"r7-170b99dd9cb6.jpg",
+"r8-170b99dd9cb6.jpg",
+"r9-170b99dd9cb6.jpg",
+"r10-170b99dd9cb6.jpg",
+"av-170b99dd9cb6.jpg"
+],
+"vtt": "https://explainers-media.daniel-chahine004.workers.dev/celeritas_optical/170b99dd9cb6.vtt",
+"chapters": [
+[
+"Intro",
+0.0
+],
+[
+"Slab",
+33.534
+],
+[
+"Lattice",
+81.068
+],
+[
+"Compare",
+105.535
+],
+[
+"Unit",
+141.102
+],
+[
+"Arrival",
+175.502
+],
+[
+"Events",
+201.502
+],
+[
+"Speed",
+237.002
+],
+[
+"Trapped",
+263.269
+],
+[
+"Problems",
+291.553
+],
+[
+"Recap",
+327.403
+]
+],
+"paper": null,
+"sources": []
+},
+{
+"id": "celeritas_prs",
+"title": "Thirteen pull requests Daniel Chahine made to Celeritas",
+"dur": 580.0,
+"v": "67620d45084c",
+"size": 25607141,
+"src": "https://explainers-media.daniel-chahine004.workers.dev/celeritas_prs/67620d45084c.mp4",
+"thumb": "https://explainers-media.daniel-chahine004.workers.dev/celeritas_prs/67620d45084c.jpg",
+"small": "https://explainers-media.daniel-chahine004.workers.dev/celeritas_prs/ac8051771d27-s.mp4",
+"issue": 75,
+"notes": 0,
+"added": 1796207404,
+"updated": 1798088280,
+"reels": [
+"r0-67620d45084c.jpg",
+"r1-67620d45084c.jpg",
+"r2-67620d45084c.jpg",
+"r3-67620d45084c.jpg",
+"r4-67620d45084c.jpg",
+"r5-67620d45084c.jpg",
+"r6-67620d45084c.jpg",
+"r7-67620d45084c.jpg",
+"r8-67620d45084c.jpg",
+"r9-67620d45084c.jpg",
+"r10-67620d45084c.jpg",
+"r11-67620d45084c.jpg",
+"r12-67620d45084c.jpg",
+"r13-67620d45084c.jpg",
+"r14-67620d45084c.jpg",
+"r15-67620d45084c.jpg",
+"r16-67620d45084c.jpg",
+"r17-67620d45084c.jpg",
+"av-67620d45084c.jpg"
+],
+"vtt": "https://explainers-media.daniel-chahine004.workers.dev/celeritas_prs/67620d45084c.vtt",
+"chapters": [
+[
+"Intro",
+0.0
+],
+[
+"P1 intro",
+31.8
+],
+[
+"Mie dir",
+50.384
+],
+[
+"Gamma light",
+83.318
+],
+[
+"Fresnel TM",
+113.152
+],
+[
+"Crash geom",
+148.769
+],
+[
+"Build fix",
+185.386
+],
+[
+"Cher issue",
+206.836
+],
+[
+"Loop",
+233.72
+],
+[
+"Scint",
+259.504
+],
+[
+"Reflect",
+296.304
+],
+[
+"One point",
+338.738
+],
+[
+"Long step",
+370.022
+],
+[
+"Delta cut",
+412.689
+],
+[
+"Cos clamp",
+439.739
+],
+[
+"Near z",
+473.456
+],
+[
+"Geom fail",
+514.206
+],
+[
+"Recap",
+541.04
+]
+],
+"paper": null,
+"sources": []
+},
 {
 "id": "plenoptic_scint",
 "title": "Plenoptic imaging of particle interactions in scintillation detectors",
@@ -1855,103 +2044,6 @@ null,
 "sources": []
 },
 {
-"id": "celeritas_prs",
-"title": "Thirteen pull requests Daniel Chahine made to Celeritas",
-"dur": 580.3,
-"v": "ec4f16e72929",
-"size": 49961659,
-"src": "https://explainers-media.daniel-chahine004.workers.dev/celeritas_prs/ec4f16e72929.mp4",
-"thumb": "https://explainers-media.daniel-chahine004.workers.dev/celeritas_prs/ec4f16e72929.jpg",
-"small": "https://explainers-media.daniel-chahine004.workers.dev/celeritas_prs/96ad033a9c76-s.mp4",
-"issue": 75,
-"notes": 0,
-"added": 1796207404,
-"updated": 1796929192,
-"reels": [
-"r0-ec4f16e72929.jpg",
-"r1-ec4f16e72929.jpg",
-"r2-ec4f16e72929.jpg",
-"r3-ec4f16e72929.jpg",
-"r4-ec4f16e72929.jpg",
-"r5-ec4f16e72929.jpg",
-"r6-ec4f16e72929.jpg",
-"r7-ec4f16e72929.jpg",
-"r8-ec4f16e72929.jpg",
-"r9-ec4f16e72929.jpg",
-"r10-ec4f16e72929.jpg",
-"r11-ec4f16e72929.jpg",
-"r12-ec4f16e72929.jpg",
-"r13-ec4f16e72929.jpg",
-"r14-ec4f16e72929.jpg",
-"av-ec4f16e72929.jpg"
-],
-"vtt": "https://explainers-media.daniel-chahine004.workers.dev/celeritas_prs/ec4f16e72929.vtt",
-"chapters": [
-[
-"Intro",
-0.0
-],
-[
-"P1 intro",
-31.8
-],
-[
-"Mie dir",
-50.384
-],
-[
-"Gamma light",
-83.318
-],
-[
-"Fresnel TM",
-113.152
-],
-[
-"Crash geom",
-148.769
-],
-[
-"Build fix",
-185.386
-],
-[
-"Cher issue",
-206.836
-],
-[
-"Loop",
-233.72
-],
-[
-"Scint",
-259.504
-],
-[
-"Reflect",
-296.304
-],
-[
-"One point",
-338.738
-],
-[
-"Long step",
-370.022
-],
-[
-"Delta cut",
-412.689
-],
-[
-"Cos clamp",
-439.739
-]
-],
-"paper": null,
-"sources": []
-},
-{
 "id": "diff_optics_engine",
 "title": "LuMOS: a differentiable model of light response in monolithic scintillators, validated…",
 "dur": 518.5,
@@ -2806,47 +2898,47 @@ null,
 ],
 [
 "Grating",
-39.367
+39.317
 ],
 [
 "Envelope",
-72.601
+72.534
 ],
 [
 "Optical eq",
-106.951
+106.668
 ],
 [
 "Electro",
-140.385
+140.118
 ],
 [
 "Coupling",
-172.702
+172.402
 ],
 [
 "Steady",
-204.686
+205.619
 ],
 [
 "Slices",
-242.186
+243.853
 ],
 [
 "Stats",
-280.603
+282.22
 ],
 [
 "Phase noise",
-310.437
+312.07
 ],
 [
 "Phase check",
-339.337
+340.97
 ],
 [
 "Takeaway",
-372.654
+374.304
 ]
 ],
 "paper": null,
@@ -8776,83 +8868,6 @@ null,
 ]
 }
 ]
-},
-{
-"id": "celeritas_optical",
-"title": "Validation of Celeritas GPU optical photon transport for monolithic scintillation…",
-"dur": 366.4,
-"v": "ff16df123ea1",
-"size": 24146023,
-"src": "https://explainers-media.daniel-chahine004.workers.dev/celeritas_optical/ff16df123ea1.mp4",
-"thumb": "https://explainers-media.daniel-chahine004.workers.dev/celeritas_optical/ff16df123ea1.jpg",
-"small": "https://explainers-media.daniel-chahine004.workers.dev/celeritas_optical/c2e509c3756a-s.mp4",
-"issue": 1,
-"notes": 0,
-"added": 1794493650,
-"updated": 1794493650,
-"reels": [
-"r0-ff16df123ea1.jpg",
-"r1-ff16df123ea1.jpg",
-"r2-ff16df123ea1.jpg",
-"r3-ff16df123ea1.jpg",
-"r4-ff16df123ea1.jpg",
-"r5-ff16df123ea1.jpg",
-"r6-ff16df123ea1.jpg",
-"r7-ff16df123ea1.jpg",
-"r8-ff16df123ea1.jpg",
-"r9-ff16df123ea1.jpg",
-"r10-ff16df123ea1.jpg",
-"av-ff16df123ea1.jpg"
-],
-"vtt": "https://explainers-media.daniel-chahine004.workers.dev/celeritas_optical/ff16df123ea1.vtt",
-"chapters": [
-[
-"Intro",
-0.0
-],
-[
-"Slab",
-33.534
-],
-[
-"Lattice",
-81.118
-],
-[
-"Compare",
-105.585
-],
-[
-"Unit",
-141.152
-],
-[
-"Arrival",
-175.552
-],
-[
-"Events",
-201.552
-],
-[
-"Speed",
-237.052
-],
-[
-"Trapped",
-263.319
-],
-[
-"Problems",
-291.603
-],
-[
-"Recap",
-327.537
-]
-],
-"paper": null,
-"sources": []
 },
 {
 "id": "lxe_tpc",
