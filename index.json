@@ -1,5 +1,5 @@
 {
-"generated": 1798095723,
+"generated": 1798096584,
 "playlists": [
 {
 "name": "PET reading",
@@ -25,6 +25,91 @@
 }
 ],
 "videos": [
+{
+"id": "pet_dl_recon",
+"title": "Deep Learning for PET Image Reconstruction",
+"dur": 774.0,
+"v": "2f260dcf5131",
+"size": 215023501,
+"src": "https://explainers-media.daniel-chahine004.workers.dev/pet_dl_recon/2f260dcf5131.mp4",
+"thumb": "https://explainers-media.daniel-chahine004.workers.dev/pet_dl_recon/2f260dcf5131.jpg",
+"small": "https://explainers-media.daniel-chahine004.workers.dev/pet_dl_recon/bb1133029cb2-s.mp4",
+"issue": 33,
+"notes": 0,
+"added": 1793104223,
+"updated": 1798096584,
+"reels": [
+"r0-2f260dcf5131.jpg",
+"r1-2f260dcf5131.jpg",
+"r2-2f260dcf5131.jpg",
+"r3-2f260dcf5131.jpg",
+"r4-2f260dcf5131.jpg",
+"r5-2f260dcf5131.jpg",
+"r6-2f260dcf5131.jpg",
+"r7-2f260dcf5131.jpg",
+"r8-2f260dcf5131.jpg",
+"r9-2f260dcf5131.jpg",
+"r10-2f260dcf5131.jpg",
+"r11-2f260dcf5131.jpg",
+"av-2f260dcf5131.jpg"
+],
+"vtt": "https://explainers-media.daniel-chahine004.workers.dev/pet_dl_recon/2f260dcf5131.vtt",
+"chapters": [
+[
+"Intro",
+0.0
+],
+[
+"Model",
+57.15
+],
+[
+"Synthesis",
+133.05
+],
+[
+"Shift",
+190.75
+],
+[
+"Layers",
+238.8
+],
+[
+"Deep",
+323.134
+],
+[
+"Four ways",
+398.568
+],
+[
+"Direct",
+444.352
+],
+[
+"Prior",
+512.969
+],
+[
+"Unrolled",
+589.553
+],
+[
+"Outlook",
+683.87
+],
+[
+"Takeaway",
+733.837
+]
+],
+"paper": {
+"cite": "Reader et al. · IEEE TRPMS 2021",
+"url": "https://doi.org/10.1109/trpms.2020.3014786"
+},
+"sources": []
+},
 {
 "id": "cion_pet_physics",
 "title": "Cion_pet_physics, a topic video: why a post-treatment PET image of a carbon-ion beam is…",
@@ -11434,91 +11519,6 @@ null,
 "paper": {
 "cite": "Mehranian & Reader · IEEE TRPMS 2021",
 "url": "https://doi.org/10.1109/trpms.2020.3004408"
-},
-"sources": []
-},
-{
-"id": "pet_dl_recon",
-"title": "Deep Learning for PET Image Reconstruction",
-"dur": 774.0,
-"v": "f7c0f6246268",
-"size": 215493357,
-"src": "https://explainers-media.daniel-chahine004.workers.dev/pet_dl_recon/f7c0f6246268.mp4",
-"thumb": "https://explainers-media.daniel-chahine004.workers.dev/pet_dl_recon/f7c0f6246268.jpg",
-"small": "https://explainers-media.daniel-chahine004.workers.dev/pet_dl_recon/e580ddfe1e70-s.mp4",
-"issue": 33,
-"notes": 0,
-"added": 1793104223,
-"updated": 1793242753,
-"reels": [
-"r0-f7c0f6246268.jpg",
-"r1-f7c0f6246268.jpg",
-"r2-f7c0f6246268.jpg",
-"r3-f7c0f6246268.jpg",
-"r4-f7c0f6246268.jpg",
-"r5-f7c0f6246268.jpg",
-"r6-f7c0f6246268.jpg",
-"r7-f7c0f6246268.jpg",
-"r8-f7c0f6246268.jpg",
-"r9-f7c0f6246268.jpg",
-"r10-f7c0f6246268.jpg",
-"r11-f7c0f6246268.jpg",
-"av-f7c0f6246268.jpg"
-],
-"vtt": "https://explainers-media.daniel-chahine004.workers.dev/pet_dl_recon/f7c0f6246268.vtt",
-"chapters": [
-[
-"Intro",
-0.0
-],
-[
-"Model",
-57.15
-],
-[
-"Synthesis",
-132.95
-],
-[
-"Shift",
-190.65
-],
-[
-"Layers",
-238.717
-],
-[
-"Deep",
-323.051
-],
-[
-"Four ways",
-398.485
-],
-[
-"Direct",
-444.269
-],
-[
-"Prior",
-512.886
-],
-[
-"Unrolled",
-589.47
-],
-[
-"Outlook",
-683.787
-],
-[
-"Takeaway",
-733.754
-]
-],
-"paper": {
-"cite": "Reader et al. · IEEE TRPMS 2021",
-"url": "https://doi.org/10.1109/trpms.2020.3014786"
 },
 "sources": []
 },
