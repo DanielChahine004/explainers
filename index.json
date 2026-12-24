@@ -1,5 +1,5 @@
 {
-"generated": 1797571878,
+"generated": 1798087472,
 "playlists": [
 {
 "name": "PET reading",
@@ -25,6 +25,974 @@
 }
 ],
 "videos": [
+{
+"id": "plenoptic_scint",
+"title": "Plenoptic imaging of particle interactions in scintillation detectors",
+"dur": 456.5,
+"v": "1242a44fefd1",
+"size": 43652092,
+"src": "https://explainers-media.daniel-chahine004.workers.dev/plenoptic_scint/1242a44fefd1.mp4",
+"thumb": "https://explainers-media.daniel-chahine004.workers.dev/plenoptic_scint/1242a44fefd1.jpg",
+"small": "https://explainers-media.daniel-chahine004.workers.dev/plenoptic_scint/478441d27211-s.mp4",
+"issue": 63,
+"notes": 0,
+"added": 1794744320,
+"updated": 1798087472,
+"reels": [
+"r0-1242a44fefd1.jpg",
+"r1-1242a44fefd1.jpg",
+"r2-1242a44fefd1.jpg",
+"r3-1242a44fefd1.jpg",
+"r4-1242a44fefd1.jpg",
+"r5-1242a44fefd1.jpg",
+"r6-1242a44fefd1.jpg",
+"r7-1242a44fefd1.jpg",
+"r8-1242a44fefd1.jpg",
+"r9-1242a44fefd1.jpg",
+"r10-1242a44fefd1.jpg",
+"r11-1242a44fefd1.jpg",
+"r12-1242a44fefd1.jpg",
+"av-1242a44fefd1.jpg"
+],
+"vtt": "https://explainers-media.daniel-chahine004.workers.dev/plenoptic_scint/1242a44fefd1.vtt",
+"chapters": [
+[
+"Intro",
+0.0
+],
+[
+"Masks",
+31.517
+],
+[
+"Lens",
+58.834
+],
+[
+"Multifocal",
+94.684
+],
+[
+"Bound",
+137.318
+],
+[
+"Design",
+169.252
+],
+[
+"Build",
+205.236
+],
+[
+"Dictionary",
+240.52
+],
+[
+"Clicks",
+277.587
+],
+[
+"Reconstruct",
+307.821
+],
+[
+"Results",
+335.555
+],
+[
+"Double",
+376.789
+],
+[
+"Recap",
+411.939
+]
+],
+"paper": {
+"cite": "Dai et al. · arXiv 2026",
+"url": "https://arxiv.org/abs/2607.01123"
+},
+"sources": [
+{
+"t": 0.0,
+"e": 13.68,
+"scene": "Intro",
+"cites": [
+[
+1,
+"Dated: July 2, 2026",
+"quote"
+],
+[
+1,
+"O(1) mm 3D localization",
+"quote"
+]
+]
+},
+{
+"t": 13.68,
+"e": 31.52,
+"scene": "Intro",
+"cites": [
+[
+3,
+"5 × 5 × 5 cm",
+"quote"
+],
+[
+1,
+"Scintillation detectors convert energy deposits by",
+"quote"
+],
+[
+1,
+"isotropically emitted photons",
+"quote"
+],
+[
+1,
+"O(100) detected photons",
+"quote"
+]
+]
+},
+{
+"t": 31.52,
+"e": 45.02,
+"scene": "Masks",
+"cites": [
+[
+10,
+"centroiding technique couples a single-volume",
+"quote"
+],
+[
+10,
+"fundamentally weak",
+"quote"
+],
+[
+10,
+"centimeter-scale depth",
+"quote"
+]
+]
+},
+{
+"t": 45.02,
+"e": 58.83,
+"scene": "Masks",
+"cites": [
+[
+10,
+"Coded aperture techniques introduce a thin mask",
+"quote"
+],
+[
+10,
+"requires a fraction of scintilla-",
+"quote"
+],
+[
+10,
+"phase-based optical encoding that redistributes",
+"quote"
+]
+]
+},
+{
+"t": 58.83,
+"e": 74.15,
+"scene": "Lens",
+"cites": [
+[
+3,
+"image may be formed with a single lens when the thin",
+"quote"
+],
+[
+3,
+"light source is encoded in the resulting defocus blur",
+"quote"
+]
+]
+},
+{
+"t": 74.15,
+"e": 94.68,
+"scene": "Lens",
+"cites": [
+[
+3,
+"a small f -number is required",
+"quote"
+],
+[
+3,
+"increasing the",
+"quote"
+],
+[
+3,
+"removing the main lens",
+"quote"
+],
+[
+3,
+"working distance of 5 mm",
+"quote"
+],
+[
+3,
+"of 18.5 mm. The small distances",
+"quote"
+]
+]
+},
+{
+"t": 94.68,
+"e": 108.45,
+"scene": "Multifocal",
+"cites": [
+[
+3,
+"all lenslets share the same focal length and simi-",
+"quote"
+],
+[
+3,
+"restricts the available depth",
+"quote"
+]
+]
+},
+{
+"t": 108.45,
+"e": 122.67,
+"scene": "Multifocal",
+"cites": [
+[
+5,
+"with focal lengths of 3, 4.5, 6,",
+"quote"
+],
+[
+5,
+"7.5, 9.0, 12, and 15 mm",
+"quote"
+],
+[
+3,
+"multiple lenslets with identical diameters",
+"quote"
+],
+[
+5,
+"3 mm-diameter plano-convex mi-",
+"quote"
+],
+[
+5,
+"42 lenses arranged in a hexagonal",
+"quote"
+]
+]
+},
+{
+"t": 122.67,
+"e": 138.1,
+"scene": "Multifocal",
+"cites": [
+[
+3,
+"variation in focal length introduces",
+"quote"
+],
+[
+3,
+"focal diversity in the PSF across the volume",
+"quote"
+]
+]
+},
+{
+"t": 138.1,
+"e": 154.48,
+"scene": "Bound",
+"cites": [
+[
+3,
+"the Cram'er-Rao inequality [34, 35], which lower-bounds",
+"quote"
+],
+[
+3,
+"(CRLB) the uncertainty achievable by any unbiased",
+"quote"
+],
+[
+3,
+"which quantifies how the expected intensity measurement",
+"quote"
+]
+]
+},
+{
+"t": 154.48,
+"e": 169.75,
+"scene": "Bound",
+"cites": [
+[
+4,
+"shot-noise-limited intensity measurements",
+"quote"
+],
+[
+4,
+"where bi (θ) is the measurement intensity at pixel",
+"quote"
+]
+]
+},
+{
+"t": 169.75,
+"e": 185.02,
+"scene": "Design",
+"cites": [
+[
+4,
+"The depth of the isotropic light source ranges from 0 to 50 mm",
+"quote"
+],
+[
+3,
+"f ∈ {3, 9, 15} mm",
+"quote"
+],
+[
+4,
+"restricted to narrow depth-of-field peaks",
+"quote"
+]
+]
+},
+{
+"t": 185.02,
+"e": 205.73,
+"scene": "Design",
+"cites": [
+[
+4,
+"proposed multifocal architecture maintains a consistently",
+"quote"
+],
+[
+4,
+"at z = 3.5 mm, our multifocal de-",
+"quote"
+],
+[
+4,
+"35× lower CRLB than the f = 15 mm",
+"quote"
+],
+[
+4,
+"ranging from 60 to 500 pho-",
+"quote"
+],
+[
+4,
+"distance to the MLA is associated with a larger solid",
+"quote"
+]
+]
+},
+{
+"t": 205.73,
+"e": 220.58,
+"scene": "Build",
+"cites": [
+[
+5,
+"2 × 2 pixel binning was applied, resulting in an effective",
+"quote"
+],
+[
+5,
+"6.9",
+"quote"
+],
+[
+5,
+"2 × 3 cm",
+"quote"
+]
+]
+},
+{
+"t": 220.58,
+"e": 241.02,
+"scene": "Build",
+"cites": [
+[
+5,
+"impractical to gen-",
+"quote"
+],
+[
+5,
+"motorized three-axis",
+"quote"
+],
+[
+5,
+"nal peak emission wavelength of 570 nm was mounted",
+"quote"
+],
+[
+5,
+"approximate the emission spectrum",
+"quote"
+]
+]
+},
+{
+"t": 241.02,
+"e": 260.55,
+"scene": "Dictionary",
+"cites": [
+[
+5,
+"approximate local shift",
+"quote"
+],
+[
+6,
+"using 10 axial planes with a spacing",
+"quote"
+],
+[
+6,
+"11 × 11 lateral grid with a spacing of 5 mm",
+"quote"
+],
+[
+8,
+"set containing 1210 PSFs is downsampled by",
+"quote"
+]
+]
+},
+{
+"t": 260.55,
+"e": 277.58,
+"scene": "Dictionary",
+"cites": [
+[
+6,
+"m = 7 mea-",
+"quote"
+],
+[
+6,
+"we apply a high dynamic range",
+"quote"
+],
+[
+6,
+"HDR PSF estimate is then computed by averaging the",
+"quote"
+]
+]
+},
+{
+"t": 277.58,
+"e": 294.17,
+"scene": "Clicks",
+"cites": [
+[
+1,
+"O(100) detected photons",
+"quote"
+],
+[
+6,
+"images by sampling a specified number",
+"quote"
+],
+[
+6,
+"pixel records whether at least one photon is detected dur-",
+"quote"
+]
+]
+},
+{
+"t": 294.17,
+"e": 307.82,
+"scene": "Clicks",
+"cites": [
+[
+6,
+"eled as a Bernoulli random variable",
+"quote"
+],
+[
+6,
+"scaled by the expected detected photon count",
+"quote"
+]
+]
+},
+{
+"t": 307.82,
+"e": 320.13,
+"scene": "Reconstruct",
+"cites": [
+[
+7,
+"negative log-likelihood (NLL) to evaluate how the prob-",
+"quote"
+],
+[
+7,
+"model from a discrete grid of collected PSFs, denoted",
+"quote"
+]
+]
+},
+{
+"t": 320.13,
+"e": 335.55,
+"scene": "Reconstruct",
+"cites": [
+[
+8,
+"off-",
+"quote"
+],
+[
+7,
+"optimal local translation within this",
+"quote"
+],
+[
+8,
+"the NLL varies smoothly",
+"quote"
+],
+[
+8,
+"parabolic function",
+"quote"
+]
+]
+},
+{
+"t": 335.55,
+"e": 360.5,
+"scene": "Results",
+"cites": [
+[
+8,
+"five representative single-vertex source",
+"quote"
+],
+[
+8,
+"100 expected photons",
+"quote"
+],
+[
+9,
+"3D localization error remains near 1 mm across most of",
+"quote"
+],
+[
+9,
+"the error remains stable over the",
+"quote"
+],
+[
+9,
+"active lens-array aperture is approximately 3 cm × 4 cm",
+"quote"
+],
+[
+9,
+"5 cm × 5 cm scintillator cross",
+"quote"
+]
+]
+},
+{
+"t": 360.5,
+"e": 376.78,
+"scene": "Results",
+"cites": [
+[
+9,
+"as the expected photon count decreases, reflecting the",
+"quote"
+],
+[
+9,
+"At 50 expected photons",
+"quote"
+],
+[
+9,
+"occasional large-error trials occur because the realized",
+"quote"
+],
+[
+9,
+"limited by the system when more than 100",
+"quote"
+]
+]
+},
+{
+"t": 376.78,
+"e": 393.83,
+"scene": "Double",
+"cites": [
+[
+8,
+"K times to find the scattering events that best",
+"quote"
+],
+[
+7,
+"This optimization is implemented using Newton",
+"quote"
+],
+[
+10,
+"the same lateral position, (x, y) = (1, 1) mm, so that",
+"quote"
+]
+]
+},
+{
+"t": 393.83,
+"e": 412.21,
+"scene": "Double",
+"cites": [
+[
+10,
+"each vertex producing an expected photon count of 125",
+"quote"
+],
+[
+10,
+"difficult when the two vertices are close in depth",
+"quote"
+],
+[
+10,
+"responses become more distinguishable, generally reduc-",
+"quote"
+]
+]
+},
+{
+"t": 412.21,
+"e": 456.12,
+"scene": "Recap",
+"cites": [
+[
+1,
+"O(100) detected photons",
+"quote"
+],
+[
+10,
+"phase-based optical encoding that redistributes",
+"quote"
+],
+[
+3,
+"variation in focal length introduces",
+"quote"
+],
+[
+4,
+"proposed multifocal architecture maintains a consistently",
+"quote"
+],
+[
+8,
+"set containing 1210 PSFs is downsampled by",
+"quote"
+],
+[
+1,
+"O(1) mm 3D localization",
+"quote"
+],
+[
+10,
+"difficult when the two vertices are close in depth",
+"quote"
+],
+[
+5,
+"system calibration was performed in air",
+"quote"
+],
+[
+10,
+"ple case when the two light sources share equal expected",
+"quote"
+]
+]
+}
+]
+},
+{
+"id": "pet_diffusion",
+"title": "Diffusion models for medical image reconstruction",
+"dur": 740.4,
+"v": "545ffb4e7e02",
+"size": 234870279,
+"src": "https://explainers-media.daniel-chahine004.workers.dev/pet_diffusion/545ffb4e7e02.mp4",
+"thumb": "https://explainers-media.daniel-chahine004.workers.dev/pet_diffusion/545ffb4e7e02.jpg",
+"small": "https://explainers-media.daniel-chahine004.workers.dev/pet_diffusion/15179470f49e-s.mp4",
+"issue": 35,
+"notes": 0,
+"added": 1793164915,
+"updated": 1798087472,
+"reels": [
+"r0-545ffb4e7e02.jpg",
+"r1-545ffb4e7e02.jpg",
+"r2-545ffb4e7e02.jpg",
+"r3-545ffb4e7e02.jpg",
+"r4-545ffb4e7e02.jpg",
+"r5-545ffb4e7e02.jpg",
+"r6-545ffb4e7e02.jpg",
+"r7-545ffb4e7e02.jpg",
+"r8-545ffb4e7e02.jpg",
+"r9-545ffb4e7e02.jpg",
+"av-545ffb4e7e02.jpg"
+],
+"vtt": "https://explainers-media.daniel-chahine004.workers.dev/pet_diffusion/545ffb4e7e02.vtt",
+"chapters": [
+[
+"Intro",
+0.0
+],
+[
+"Paradigms",
+69.434
+],
+[
+"Noising",
+134.418
+],
+[
+"Score",
+203.902
+],
+[
+"Recon",
+286.169
+],
+[
+"Practical",
+375.269
+],
+[
+"Modalities",
+427.503
+],
+[
+"Directions",
+551.57
+],
+[
+"Outlook",
+642.254
+],
+[
+"Takeaway",
+702.221
+]
+],
+"paper": {
+"cite": "Webber & Reader · BJR|AI 2024",
+"url": "https://doi.org/10.1093/bjrai/ubae013"
+},
+"sources": []
+},
+{
+"id": "pet_dl_review",
+"title": "Deep learning-based PET image denoising and reconstruction: a review",
+"dur": 714.9,
+"v": "7a78293ad978",
+"size": 152816959,
+"src": "https://explainers-media.daniel-chahine004.workers.dev/pet_dl_review/7a78293ad978.mp4",
+"thumb": "https://explainers-media.daniel-chahine004.workers.dev/pet_dl_review/7a78293ad978.jpg",
+"small": "https://explainers-media.daniel-chahine004.workers.dev/pet_dl_review/fdcb5b8eba82-s.mp4",
+"issue": 34,
+"notes": 0,
+"added": 1793155014,
+"updated": 1798087472,
+"reels": [
+"r0-7a78293ad978.jpg",
+"r1-7a78293ad978.jpg",
+"r2-7a78293ad978.jpg",
+"r3-7a78293ad978.jpg",
+"r4-7a78293ad978.jpg",
+"r5-7a78293ad978.jpg",
+"r6-7a78293ad978.jpg",
+"r7-7a78293ad978.jpg",
+"r8-7a78293ad978.jpg",
+"r9-7a78293ad978.jpg",
+"av-7a78293ad978.jpg"
+],
+"vtt": "https://explainers-media.daniel-chahine004.workers.dev/pet_dl_review/7a78293ad978.vtt",
+"chapters": [
+[
+"Intro",
+0.0
+],
+[
+"Classical",
+71.7
+],
+[
+"Overview",
+193.583
+],
+[
+"Denoise",
+217.417
+],
+[
+"Self sup",
+298.817
+],
+[
+"Emerging",
+365.017
+],
+[
+"Direct",
+394.101
+],
+[
+"Iterative",
+547.968
+],
+[
+"Outlook",
+647.102
+],
+[
+"Takeaway",
+680.386
+]
+],
+"paper": {
+"cite": "Hashimoto et al. · Radiol Phys Technol 2024",
+"url": "https://doi.org/10.1007/s12194-024-00780-3"
+},
+"sources": []
+},
+{
+"id": "lnp_comet",
+"title": "COMET, a transformer that predicts the efficacy of a whole lipid nanoparticle recipe",
+"dur": 574.1,
+"v": "fdc8fcb5fb56",
+"size": 51915248,
+"src": "https://explainers-media.daniel-chahine004.workers.dev/lnp_comet/fdc8fcb5fb56.mp4",
+"thumb": "https://explainers-media.daniel-chahine004.workers.dev/lnp_comet/fdc8fcb5fb56.jpg",
+"small": "https://explainers-media.daniel-chahine004.workers.dev/lnp_comet/45c7595f7904-s.mp4",
+"issue": 18,
+"notes": 0,
+"added": 1794062352,
+"updated": 1798087472,
+"reels": [
+"r0-fdc8fcb5fb56.jpg",
+"r1-fdc8fcb5fb56.jpg",
+"r2-fdc8fcb5fb56.jpg",
+"r3-fdc8fcb5fb56.jpg",
+"r4-fdc8fcb5fb56.jpg",
+"r5-fdc8fcb5fb56.jpg",
+"r6-fdc8fcb5fb56.jpg",
+"r7-fdc8fcb5fb56.jpg",
+"r8-fdc8fcb5fb56.jpg",
+"r9-fdc8fcb5fb56.jpg",
+"r10-fdc8fcb5fb56.jpg",
+"r11-fdc8fcb5fb56.jpg",
+"r12-fdc8fcb5fb56.jpg",
+"av-fdc8fcb5fb56.jpg"
+],
+"vtt": "https://explainers-media.daniel-chahine004.workers.dev/lnp_comet/fdc8fcb5fb56.vtt",
+"chapters": [
+[
+"Intro",
+0.0
+],
+[
+"Recipe",
+43.35
+],
+[
+"Lance",
+86.184
+],
+[
+"Reads",
+136.068
+],
+[
+"Tokens",
+187.418
+],
+[
+"Attention",
+222.318
+],
+[
+"Ranking",
+258.252
+],
+[
+"Scores",
+294.902
+],
+[
+"Learned",
+353.736
+],
+[
+"Screen",
+391.103
+],
+[
+"Bench",
+434.17
+],
+[
+"Reach",
+473.17
+],
+[
+"Takeaway",
+515.154
+]
+],
+"paper": {
+"cite": "Chan, Kirtane et al. · Nature Nanotechnology 2025",
+"url": "https://doi.org/10.1038/s41565-025-01975-4"
+},
+"sources": []
+},
 {
 "id": "segmento",
 "title": "Segmento: Flexible In-Context Segmentation of 3D Biomedical Imaging Datasets",
@@ -915,9 +1883,6 @@ null,
 "r12-ec4f16e72929.jpg",
 "r13-ec4f16e72929.jpg",
 "r14-ec4f16e72929.jpg",
-"r15-ec4f16e72929.jpg",
-"r16-ec4f16e72929.jpg",
-"r17-ec4f16e72929.jpg",
 "av-ec4f16e72929.jpg"
 ],
 "vtt": "https://explainers-media.daniel-chahine004.workers.dev/celeritas_prs/ec4f16e72929.vtt",
@@ -928,71 +1893,59 @@ null,
 ],
 [
 "P1 intro",
-31.817
+31.8
 ],
 [
 "Mie dir",
-50.367
+50.384
 ],
 [
 "Gamma light",
-83.317
+83.318
 ],
 [
 "Fresnel TM",
-113.184
+113.152
 ],
 [
 "Crash geom",
-148.851
+148.769
 ],
 [
 "Build fix",
-185.501
+185.386
 ],
 [
 "Cher issue",
-206.968
+206.836
 ],
 [
 "Loop",
-233.818
+233.72
 ],
 [
 "Scint",
-259.618
+259.504
 ],
 [
 "Reflect",
-296.452
+296.304
 ],
 [
 "One point",
-338.936
+338.738
 ],
 [
 "Long step",
-370.27
+370.022
 ],
 [
 "Delta cut",
-412.987
+412.689
 ],
 [
 "Cos clamp",
-440.054
-],
-[
-"Near z",
-473.804
-],
-[
-"Geom fail",
-514.588
-],
-[
-"Recap",
-541.455
+439.739
 ]
 ],
 "paper": null,
@@ -1186,7 +2139,7 @@ null,
 "sources": [
 {
 "t": 0.02,
-"e": 18.1,
+"e": 26.8,
 "scene": "Gap",
 "cites": [
 [
@@ -1202,23 +2155,6 @@ null,
 [
 2,
 "Since it is almost impossible to directly measure",
-"quote"
-]
-]
-},
-{
-"t": 18.1,
-"e": 26.8,
-"scene": "Gap",
-"cites": [
-[
-1,
-"dose from PET images for RI beams",
-"quote"
-],
-[
-1,
-"11C and 15O",
 "quote"
 ]
 ]
@@ -1495,7 +2431,7 @@ null,
 },
 {
 "t": 201.37,
-"e": 210.37,
+"e": 228.46,
 "scene": "Count",
 "cites": [
 [
@@ -1516,33 +2452,6 @@ null,
 [
 6,
 "A polyenergetic ion beam was assumed to be composed of multiple",
-"quote"
-]
-]
-},
-{
-"t": 210.37,
-"e": 228.46,
-"scene": "Count",
-"cites": [
-[
-1,
-"the depth dose of polyenergetic ion beams of 11C and 15O from PET images",
-"quote"
-],
-[
-6,
-"number of required mono-energetic ion beams",
-"quote"
-],
-[
-6,
-"increased from 1 until the mean squared error between the measured",
-"quote"
-],
-[
-8,
-"beams when thirteen and eleven monoenergetic ion beams were",
 "quote"
 ]
 ]
@@ -1667,7 +2576,7 @@ null,
 },
 {
 "t": 297.39,
-"e": 307.69,
+"e": 314.99,
 "scene": "Regions",
 "cites": [
 [
@@ -1688,33 +2597,6 @@ null,
 [
 1,
 "the depth dose of polyenergetic ion beams of 11C and 15O from PET images",
-"quote"
-]
-]
-},
-{
-"t": 307.69,
-"e": 314.99,
-"scene": "Regions",
-"cites": [
-[
-4,
-"less than 0.62), the Bragg peak",
-"quote"
-],
-[
-4,
-"was between 0.62 and 1 before the Bragg peak, and between 1 and 0.19",
-"quote"
-],
-[
-4,
-"the relative measured dose was less than 0.19)",
-"quote"
-],
-[
-4,
-"relative measured depth dose was less than 0.62)",
 "quote"
 ]
 ]
@@ -1802,7 +2684,7 @@ null,
 },
 {
 "t": 377.34,
-"e": 393.2,
+"e": 411.24,
 "scene": "Limits",
 "cites": [
 [
@@ -1823,43 +2705,6 @@ null,
 [
 8,
 "plateau and tail regions in PMMA can potentially be improved by implementing",
-"quote"
-]
-]
-},
-{
-"t": 393.2,
-"e": 411.24,
-"scene": "Limits",
-"cites": [
-[
-8,
-"by measuring the depth doses for all monoenergetic beams",
-"quote"
-],
-[
-8,
-"phantom the accuracy of the predicted doses in the plateau and tail",
-"quote"
-],
-[
-8,
-"The average",
-"quote"
-],
-[
-8,
-"MRE was less than 0.91% for all regions",
-"quote"
-],
-[
-9,
-"biological washout",
-"quote"
-],
-[
-9,
-"the natural transport of RI ions or positron-emitting nuclei",
 "quote"
 ]
 ]
@@ -2176,7 +3021,7 @@ null,
 ],
 [
 null,
-"Rutherford 2022: \"One 12C ion 116 mm SOBP (SOBP116) with energies between 200 and 350 MeV u-1\"",
+"Rutherford 2022: \"One 12C ion 116 mm SOBP (SOBP116) with energies between 200 and 350 MeV u-1, with energy separations of 2 MeV u-1\", \"flat biological dose\"; (350 - 200)/2 + 1 = 76 energies drawn",
 "computed"
 ]
 ]
@@ -2210,7 +3055,7 @@ null,
 ],
 [
 4,
-"Fig. 3 curve ends in water: 250 MeV protons 21 mm, 491 MeV/u carbon about 8 mm, start width 5 mm",
+"Fig. 3: 250 MeV protons 5 mm at the exit window, about 7.5 mm at the water (140 cm), 21 mm at the end; 491 MeV/u carbon about 8 mm at the end",
 "figure"
 ]
 ]
@@ -2261,7 +3106,7 @@ null,
 },
 {
 "t": 196.81,
-"e": 224.04,
+"e": 249.52,
 "scene": "Target",
 "cites": [
 [
@@ -2278,23 +3123,6 @@ null,
 null,
 "Rutherford 2022: \"in carbon ion therapy, nuclear fragmentation of particles in both the beam and target can produce positron-emitting fragments\"",
 "computed"
-]
-]
-},
-{
-"t": 224.04,
-"e": 249.52,
-"scene": "Positron",
-"cites": [
-[
-8,
-"after traveling a small distance (of order mm), annihilates",
-"quote"
-],
-[
-8,
-"mas of 511 keV. These can be measured with a PET detector,",
-"quote"
 ]
 ]
 },
@@ -2337,35 +3165,13 @@ null,
 },
 {
 "t": 276.4,
-"e": 289.9,
+"e": 311.81,
 "scene": "Offline",
 "cites": [
 [
 null,
 "assumed delay 5 min: 2^(-300/19.26) = 0.00003, 2^(-5/2.037) = 0.18 = 18%, 2^(-5/9.965) = 0.71 = 71%, 2^(-5/20.385) = 0.84 = 84%",
 "computed"
-]
-]
-},
-{
-"t": 289.9,
-"e": 311.81,
-"scene": "Offline",
-"cites": [
-[
-null,
-"Rutherford 2022: \"this isotope constitutes approximately 85% of the positron-emitting fragments at the Bragg peak\"",
-"computed"
-],
-[
-14,
-"decay and biological washout processes rapidly cause signal",
-"quote"
-],
-[
-14,
-"patients, correction factors for biological washout were applied a",
-"quote"
 ]
 ]
 },
@@ -2444,7 +3250,7 @@ null,
 },
 {
 "t": 386.02,
-"e": 407.62,
+"e": 449.06,
 "scene": "Predict",
 "cites": [
 [
@@ -2465,33 +3271,6 @@ null,
 [
 16,
 "Various groups have compared β + activity predictions from",
-"quote"
-]
-]
-},
-{
-"t": 407.62,
-"e": 449.06,
-"scene": "Recap",
-"cites": [
-[
-3,
-"formula causes the characteristic Bragg peak.",
-"quote"
-],
-[
-8,
-"mas of 511 keV. These can be measured with a PET detector,",
-"quote"
-],
-[
-14,
-"activity peak. Second, we see that no direct correlation exists",
-"quote"
-],
-[
-14,
-"and monitoring greatly limits the offline method. Signal",
 "quote"
 ]
 ]
@@ -6820,734 +7599,6 @@ null,
 ]
 },
 {
-"id": "plenoptic_scint",
-"title": "Plenoptic imaging of particle interactions in scintillation detectors",
-"dur": 456.7,
-"v": "c5dbc29d2d66",
-"size": 43643982,
-"src": "https://explainers-media.daniel-chahine004.workers.dev/plenoptic_scint/c5dbc29d2d66.mp4",
-"thumb": "https://explainers-media.daniel-chahine004.workers.dev/plenoptic_scint/c5dbc29d2d66.jpg",
-"small": "https://explainers-media.daniel-chahine004.workers.dev/plenoptic_scint/f66f0485c2c8-s.mp4",
-"issue": 63,
-"notes": 1,
-"added": 1794744320,
-"updated": 1794744320,
-"reels": [
-"r0-c5dbc29d2d66.jpg",
-"r1-c5dbc29d2d66.jpg",
-"r2-c5dbc29d2d66.jpg",
-"r3-c5dbc29d2d66.jpg",
-"r4-c5dbc29d2d66.jpg",
-"r5-c5dbc29d2d66.jpg",
-"r6-c5dbc29d2d66.jpg",
-"r7-c5dbc29d2d66.jpg",
-"r8-c5dbc29d2d66.jpg",
-"r9-c5dbc29d2d66.jpg",
-"r10-c5dbc29d2d66.jpg",
-"r11-c5dbc29d2d66.jpg",
-"r12-c5dbc29d2d66.jpg",
-"av-c5dbc29d2d66.jpg"
-],
-"vtt": "https://explainers-media.daniel-chahine004.workers.dev/plenoptic_scint/c5dbc29d2d66.vtt",
-"chapters": [
-[
-"Intro",
-0.0
-],
-[
-"Masks",
-31.517
-],
-[
-"Lens",
-58.834
-],
-[
-"Multifocal",
-94.684
-],
-[
-"Bound",
-137.318
-],
-[
-"Design",
-169.435
-],
-[
-"Build",
-205.419
-],
-[
-"Dictionary",
-240.703
-],
-[
-"Clicks",
-277.77
-],
-[
-"Reconstruct",
-308.004
-],
-[
-"Results",
-335.738
-],
-[
-"Double",
-376.972
-],
-[
-"Recap",
-412.122
-]
-],
-"paper": {
-"cite": "Dai et al. · arXiv 2026",
-"url": "https://arxiv.org/abs/2607.01123"
-},
-"sources": [
-{
-"t": 0.0,
-"e": 13.68,
-"scene": "Intro",
-"cites": [
-[
-1,
-"Dated: July 2, 2026",
-"quote"
-],
-[
-1,
-"O(1) mm 3D localization",
-"quote"
-]
-]
-},
-{
-"t": 13.68,
-"e": 31.52,
-"scene": "Intro",
-"cites": [
-[
-3,
-"5 × 5 × 5 cm",
-"quote"
-],
-[
-1,
-"Scintillation detectors convert energy deposits by",
-"quote"
-],
-[
-1,
-"isotropically emitted photons",
-"quote"
-],
-[
-1,
-"O(100) detected photons",
-"quote"
-]
-]
-},
-{
-"t": 31.52,
-"e": 45.02,
-"scene": "Masks",
-"cites": [
-[
-10,
-"centroiding technique couples a single-volume",
-"quote"
-],
-[
-10,
-"fundamentally weak",
-"quote"
-],
-[
-10,
-"centimeter-scale depth",
-"quote"
-]
-]
-},
-{
-"t": 45.02,
-"e": 58.83,
-"scene": "Masks",
-"cites": [
-[
-10,
-"Coded aperture techniques introduce a thin mask",
-"quote"
-],
-[
-10,
-"requires a fraction of scintilla-",
-"quote"
-],
-[
-10,
-"phase-based optical encoding that redistributes",
-"quote"
-]
-]
-},
-{
-"t": 58.83,
-"e": 74.15,
-"scene": "Lens",
-"cites": [
-[
-3,
-"image may be formed with a single lens when the thin",
-"quote"
-],
-[
-3,
-"light source is encoded in the resulting defocus blur",
-"quote"
-]
-]
-},
-{
-"t": 74.15,
-"e": 94.68,
-"scene": "Lens",
-"cites": [
-[
-3,
-"a small f -number is required",
-"quote"
-],
-[
-3,
-"increasing the",
-"quote"
-],
-[
-3,
-"removing the main lens",
-"quote"
-],
-[
-3,
-"working distance of 5 mm",
-"quote"
-],
-[
-3,
-"of 18.5 mm. The small distances",
-"quote"
-]
-]
-},
-{
-"t": 94.68,
-"e": 108.45,
-"scene": "Multifocal",
-"cites": [
-[
-3,
-"all lenslets share the same focal length and simi-",
-"quote"
-],
-[
-3,
-"restricts the available depth",
-"quote"
-]
-]
-},
-{
-"t": 108.45,
-"e": 122.67,
-"scene": "Multifocal",
-"cites": [
-[
-5,
-"with focal lengths of 3, 4.5, 6,",
-"quote"
-],
-[
-5,
-"7.5, 9.0, 12, and 15 mm",
-"quote"
-],
-[
-3,
-"multiple lenslets with identical diameters",
-"quote"
-],
-[
-5,
-"3 mm-diameter plano-convex mi-",
-"quote"
-],
-[
-5,
-"42 lenses arranged in a hexagonal",
-"quote"
-]
-]
-},
-{
-"t": 122.67,
-"e": 137.82,
-"scene": "Multifocal",
-"cites": [
-[
-3,
-"variation in focal length introduces",
-"quote"
-],
-[
-3,
-"focal diversity in the PSF across the volume",
-"quote"
-]
-]
-},
-{
-"t": 137.82,
-"e": 154.67,
-"scene": "Bound",
-"cites": [
-[
-3,
-"the Cram'er-Rao inequality [34, 35], which lower-bounds",
-"quote"
-],
-[
-3,
-"(CRLB) the uncertainty achievable by any unbiased",
-"quote"
-],
-[
-3,
-"which quantifies how the expected intensity measurement",
-"quote"
-]
-]
-},
-{
-"t": 154.67,
-"e": 169.93,
-"scene": "Bound",
-"cites": [
-[
-4,
-"shot-noise-limited intensity measurements",
-"quote"
-],
-[
-4,
-"where bi (θ) is the measurement intensity at pixel",
-"quote"
-]
-]
-},
-{
-"t": 169.93,
-"e": 185.2,
-"scene": "Design",
-"cites": [
-[
-4,
-"The depth of the isotropic light source ranges from 0 to 50 mm",
-"quote"
-],
-[
-3,
-"f ∈ {3, 9, 15} mm",
-"quote"
-],
-[
-4,
-"restricted to narrow depth-of-field peaks",
-"quote"
-]
-]
-},
-{
-"t": 185.2,
-"e": 205.92,
-"scene": "Design",
-"cites": [
-[
-4,
-"proposed multifocal architecture maintains a consistently",
-"quote"
-],
-[
-4,
-"at z = 3.5 mm, our multifocal de-",
-"quote"
-],
-[
-4,
-"35× lower CRLB than the f = 15 mm",
-"quote"
-],
-[
-4,
-"ranging from 60 to 500 pho-",
-"quote"
-],
-[
-4,
-"distance to the MLA is associated with a larger solid",
-"quote"
-]
-]
-},
-{
-"t": 205.92,
-"e": 220.77,
-"scene": "Build",
-"cites": [
-[
-5,
-"2 × 2 pixel binning was applied, resulting in an effective",
-"quote"
-],
-[
-5,
-"6.9",
-"quote"
-],
-[
-5,
-"2 × 3 cm",
-"quote"
-]
-]
-},
-{
-"t": 220.77,
-"e": 241.2,
-"scene": "Build",
-"cites": [
-[
-5,
-"impractical to gen-",
-"quote"
-],
-[
-5,
-"motorized three-axis",
-"quote"
-],
-[
-5,
-"nal peak emission wavelength of 570 nm was mounted",
-"quote"
-],
-[
-5,
-"approximate the emission spectrum",
-"quote"
-]
-]
-},
-{
-"t": 241.2,
-"e": 260.73,
-"scene": "Dictionary",
-"cites": [
-[
-5,
-"approximate local shift",
-"quote"
-],
-[
-6,
-"using 10 axial planes with a spacing",
-"quote"
-],
-[
-6,
-"11 × 11 lateral grid with a spacing of 5 mm",
-"quote"
-],
-[
-8,
-"set containing 1210 PSFs is downsampled by",
-"quote"
-]
-]
-},
-{
-"t": 260.73,
-"e": 277.77,
-"scene": "Dictionary",
-"cites": [
-[
-6,
-"m = 7 mea-",
-"quote"
-],
-[
-6,
-"we apply a high dynamic range",
-"quote"
-],
-[
-6,
-"HDR PSF estimate is then computed by averaging the",
-"quote"
-]
-]
-},
-{
-"t": 277.77,
-"e": 294.35,
-"scene": "Clicks",
-"cites": [
-[
-1,
-"O(100) detected photons",
-"quote"
-],
-[
-6,
-"images by sampling a specified number",
-"quote"
-],
-[
-6,
-"pixel records whether at least one photon is detected dur-",
-"quote"
-]
-]
-},
-{
-"t": 294.35,
-"e": 308.0,
-"scene": "Clicks",
-"cites": [
-[
-6,
-"eled as a Bernoulli random variable",
-"quote"
-],
-[
-6,
-"scaled by the expected detected photon count",
-"quote"
-]
-]
-},
-{
-"t": 308.0,
-"e": 320.32,
-"scene": "Reconstruct",
-"cites": [
-[
-7,
-"negative log-likelihood (NLL) to evaluate how the prob-",
-"quote"
-],
-[
-7,
-"model from a discrete grid of collected PSFs, denoted",
-"quote"
-]
-]
-},
-{
-"t": 320.32,
-"e": 335.73,
-"scene": "Reconstruct",
-"cites": [
-[
-8,
-"off-",
-"quote"
-],
-[
-7,
-"optimal local translation within this",
-"quote"
-],
-[
-8,
-"the NLL varies smoothly",
-"quote"
-],
-[
-8,
-"parabolic function",
-"quote"
-]
-]
-},
-{
-"t": 335.73,
-"e": 360.68,
-"scene": "Results",
-"cites": [
-[
-8,
-"five representative single-vertex source",
-"quote"
-],
-[
-8,
-"100 expected photons",
-"quote"
-],
-[
-9,
-"3D localization error remains near 1 mm across most of",
-"quote"
-],
-[
-9,
-"the error remains stable over the",
-"quote"
-],
-[
-9,
-"active lens-array aperture is approximately 3 cm × 4 cm",
-"quote"
-],
-[
-9,
-"5 cm × 5 cm scintillator cross",
-"quote"
-]
-]
-},
-{
-"t": 360.68,
-"e": 376.97,
-"scene": "Results",
-"cites": [
-[
-9,
-"as the expected photon count decreases, reflecting the",
-"quote"
-],
-[
-9,
-"At 50 expected photons",
-"quote"
-],
-[
-9,
-"occasional large-error trials occur because the realized",
-"quote"
-],
-[
-9,
-"limited by the system when more than 100",
-"quote"
-]
-]
-},
-{
-"t": 376.97,
-"e": 394.02,
-"scene": "Double",
-"cites": [
-[
-8,
-"K times to find the scattering events that best",
-"quote"
-],
-[
-7,
-"This optimization is implemented using Newton",
-"quote"
-],
-[
-10,
-"the same lateral position, (x, y) = (1, 1) mm, so that",
-"quote"
-]
-]
-},
-{
-"t": 394.02,
-"e": 412.12,
-"scene": "Double",
-"cites": [
-[
-10,
-"each vertex producing an expected photon count of 125",
-"quote"
-],
-[
-10,
-"difficult when the two vertices are close in depth",
-"quote"
-],
-[
-10,
-"responses become more distinguishable, generally reduc-",
-"quote"
-]
-]
-},
-{
-"t": 412.12,
-"e": 456.46,
-"scene": "Recap",
-"cites": [
-[
-1,
-"O(100) detected photons",
-"quote"
-],
-[
-10,
-"phase-based optical encoding that redistributes",
-"quote"
-],
-[
-3,
-"variation in focal length introduces",
-"quote"
-],
-[
-4,
-"proposed multifocal architecture maintains a consistently",
-"quote"
-],
-[
-8,
-"set containing 1210 PSFs is downsampled by",
-"quote"
-],
-[
-1,
-"O(1) mm 3D localization",
-"quote"
-],
-[
-10,
-"difficult when the two vertices are close in depth",
-"quote"
-],
-[
-5,
-"system calibration was performed in air",
-"quote"
-],
-[
-10,
-"ple case when the two light sources share equal expected",
-"quote"
-]
-]
-}
-]
-},
-{
 "id": "semimono_preclinical",
 "title": "Development of a Preclinical PET Scanner With DOI Capabilities Using Semi-Monolithic…",
 "dur": 507.6,
@@ -10097,96 +10148,6 @@ null,
 "sources": []
 },
 {
-"id": "lnp_comet",
-"title": "COMET, a transformer that predicts the efficacy of a whole lipid nanoparticle recipe",
-"dur": 573.9,
-"v": "34719e6f6899",
-"size": 52050594,
-"src": "https://explainers-media.daniel-chahine004.workers.dev/lnp_comet/34719e6f6899.mp4",
-"thumb": "https://explainers-media.daniel-chahine004.workers.dev/lnp_comet/34719e6f6899.jpg",
-"small": "https://explainers-media.daniel-chahine004.workers.dev/lnp_comet/6ee7a0d6eee3-s.mp4",
-"issue": 18,
-"notes": 0,
-"added": 1794062352,
-"updated": 1794192613,
-"reels": [
-"r0-34719e6f6899.jpg",
-"r1-34719e6f6899.jpg",
-"r2-34719e6f6899.jpg",
-"r3-34719e6f6899.jpg",
-"r4-34719e6f6899.jpg",
-"r5-34719e6f6899.jpg",
-"r6-34719e6f6899.jpg",
-"r7-34719e6f6899.jpg",
-"r8-34719e6f6899.jpg",
-"r9-34719e6f6899.jpg",
-"r10-34719e6f6899.jpg",
-"r11-34719e6f6899.jpg",
-"r12-34719e6f6899.jpg",
-"av-34719e6f6899.jpg"
-],
-"vtt": "https://explainers-media.daniel-chahine004.workers.dev/lnp_comet/34719e6f6899.vtt",
-"chapters": [
-[
-"Intro",
-0.0
-],
-[
-"Recipe",
-43.317
-],
-[
-"Lance",
-86.001
-],
-[
-"Reads",
-135.885
-],
-[
-"Tokens",
-187.235
-],
-[
-"Attention",
-222.135
-],
-[
-"Ranking",
-258.069
-],
-[
-"Scores",
-294.719
-],
-[
-"Learned",
-353.553
-],
-[
-"Screen",
-390.92
-],
-[
-"Bench",
-433.97
-],
-[
-"Reach",
-472.97
-],
-[
-"Takeaway",
-514.954
-]
-],
-"paper": {
-"cite": "Chan, Kirtane et al. · Nature Nanotechnology 2025",
-"url": "https://doi.org/10.1038/s41565-025-01975-4"
-},
-"sources": []
-},
-{
 "id": "bone_putty",
 "title": "In vitro and in vivo evaluation of xenogeneic bone putty with the carrier of hydrogel…",
 "dur": 512.0,
@@ -11369,156 +11330,6 @@ null,
 "paper": {
 "cite": "Reader et al. · IEEE TRPMS 2021",
 "url": "https://doi.org/10.1109/trpms.2020.3014786"
-},
-"sources": []
-},
-{
-"id": "pet_dl_review",
-"title": "Deep learning-based PET image denoising and reconstruction: a review",
-"dur": 714.8,
-"v": "34a3eee1d296",
-"size": 155260574,
-"src": "https://explainers-media.daniel-chahine004.workers.dev/pet_dl_review/34a3eee1d296.mp4",
-"thumb": "https://explainers-media.daniel-chahine004.workers.dev/pet_dl_review/34a3eee1d296.jpg",
-"small": "https://explainers-media.daniel-chahine004.workers.dev/pet_dl_review/0fcb6c736b08-s.mp4",
-"issue": 34,
-"notes": 0,
-"added": 1793155014,
-"updated": 1793242290,
-"reels": [
-"r0-34a3eee1d296.jpg",
-"r1-34a3eee1d296.jpg",
-"r2-34a3eee1d296.jpg",
-"r3-34a3eee1d296.jpg",
-"r4-34a3eee1d296.jpg",
-"r5-34a3eee1d296.jpg",
-"r6-34a3eee1d296.jpg",
-"r7-34a3eee1d296.jpg",
-"r8-34a3eee1d296.jpg",
-"r9-34a3eee1d296.jpg",
-"av-34a3eee1d296.jpg"
-],
-"vtt": "https://explainers-media.daniel-chahine004.workers.dev/pet_dl_review/34a3eee1d296.vtt",
-"chapters": [
-[
-"Intro",
-0.0
-],
-[
-"Classical",
-71.7
-],
-[
-"Overview",
-190.567
-],
-[
-"Denoise",
-214.401
-],
-[
-"Self sup",
-295.635
-],
-[
-"Emerging",
-361.835
-],
-[
-"Direct",
-390.919
-],
-[
-"Iterative",
-544.786
-],
-[
-"Outlook",
-643.92
-],
-[
-"Takeaway",
-677.204
-]
-],
-"paper": {
-"cite": "Hashimoto et al. · Radiol Phys Technol 2024",
-"url": "https://doi.org/10.1007/s12194-024-00780-3"
-},
-"sources": []
-},
-{
-"id": "pet_diffusion",
-"title": "Diffusion models for medical image reconstruction",
-"dur": 740.4,
-"v": "ec0ac5a8902e",
-"size": 236365134,
-"src": "https://explainers-media.daniel-chahine004.workers.dev/pet_diffusion/ec0ac5a8902e.mp4",
-"thumb": "https://explainers-media.daniel-chahine004.workers.dev/pet_diffusion/ec0ac5a8902e.jpg",
-"small": "https://explainers-media.daniel-chahine004.workers.dev/pet_diffusion/41b0b6adade6-s.mp4",
-"issue": 35,
-"notes": 0,
-"added": 1793164915,
-"updated": 1793164915,
-"reels": [
-"r0-ec0ac5a8902e.jpg",
-"r1-ec0ac5a8902e.jpg",
-"r2-ec0ac5a8902e.jpg",
-"r3-ec0ac5a8902e.jpg",
-"r4-ec0ac5a8902e.jpg",
-"r5-ec0ac5a8902e.jpg",
-"r6-ec0ac5a8902e.jpg",
-"r7-ec0ac5a8902e.jpg",
-"r8-ec0ac5a8902e.jpg",
-"r9-ec0ac5a8902e.jpg",
-"av-ec0ac5a8902e.jpg"
-],
-"vtt": "https://explainers-media.daniel-chahine004.workers.dev/pet_diffusion/ec0ac5a8902e.vtt",
-"chapters": [
-[
-"Intro",
-0.0
-],
-[
-"Paradigms",
-69.434
-],
-[
-"Noising",
-134.418
-],
-[
-"Score",
-203.902
-],
-[
-"Recon",
-286.169
-],
-[
-"Practical",
-375.269
-],
-[
-"Modalities",
-427.503
-],
-[
-"Directions",
-551.57
-],
-[
-"Outlook",
-642.254
-],
-[
-"Takeaway",
-702.221
-]
-],
-"paper": {
-"cite": "Webber & Reader · BJR|AI 2024",
-"url": "https://doi.org/10.1093/bjrai/ubae013"
 },
 "sources": []
 },
