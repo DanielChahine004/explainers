@@ -1,5 +1,5 @@
 {
-"generated": 1798096584,
+"generated": 1798385686,
 "playlists": [
 {
 "name": "PET reading",
@@ -25,6 +25,639 @@
 }
 ],
 "videos": [
+{
+"id": "mixed_beam",
+"title": "Narration of mixed_beam, generated from plan.md by tools/planvo.py: only the voice and…",
+"dur": 475.8,
+"v": "e3fafa42cc4a",
+"size": 69101876,
+"src": "https://explainers-media.daniel-chahine004.workers.dev/mixed_beam/e3fafa42cc4a.mp4",
+"thumb": "https://explainers-media.daniel-chahine004.workers.dev/mixed_beam/e3fafa42cc4a.jpg",
+"small": "https://explainers-media.daniel-chahine004.workers.dev/mixed_beam/4f3dd066e112-s.mp4",
+"issue": 79,
+"notes": 0,
+"added": 1798385686,
+"updated": 1798385686,
+"reels": [
+"r0-e3fafa42cc4a.jpg",
+"r1-e3fafa42cc4a.jpg",
+"r2-e3fafa42cc4a.jpg",
+"r3-e3fafa42cc4a.jpg",
+"r4-e3fafa42cc4a.jpg",
+"r5-e3fafa42cc4a.jpg",
+"r6-e3fafa42cc4a.jpg",
+"r7-e3fafa42cc4a.jpg",
+"r8-e3fafa42cc4a.jpg",
+"r9-e3fafa42cc4a.jpg",
+"av-e3fafa42cc4a.jpg"
+],
+"vtt": "https://explainers-media.daniel-chahine004.workers.dev/mixed_beam/e3fafa42cc4a.vtt",
+"chapters": [
+[
+"Gap",
+0.0
+],
+[
+"Ring",
+42.633
+],
+[
+"Range",
+88.45
+],
+[
+"Stack",
+131.667
+],
+[
+"Tail",
+177.65
+],
+[
+"Ball",
+229.45
+],
+[
+"Image",
+270.533
+],
+[
+"Infer",
+317.23
+],
+[
+"Compare",
+367.747
+],
+[
+"Recap",
+429.614
+]
+],
+"paper": {
+"cite": "Volz, Hetzel et al. · arXiv 2026",
+"url": "https://arxiv.org/abs/2603.12975"
+},
+"sources": [
+{
+"t": 0.34,
+"e": 21.62,
+"scene": "Gap",
+"cites": [
+[
+2,
+"lies in the Bragg peak",
+"quote"
+],
+[
+2,
+"undermined by range uncertainties inside",
+"quote"
+],
+[
+2,
+"exacerbated by anatomical motion",
+"quote"
+],
+[
+2,
+"margins are currently applied, blunting the",
+"quote"
+]
+]
+},
+{
+"t": 21.62,
+"e": 42.95,
+"scene": "Gap",
+"cites": [
+[
+1,
+"GSI Helmholtzzentrum",
+"quote"
+],
+[
+2,
+"simultaneous therapeutic irradiation and real-time",
+"quote"
+],
+[
+6,
+"representing a lung tumor treatment",
+"quote"
+]
+]
+},
+{
+"t": 42.95,
+"e": 69.71,
+"scene": "Ring",
+"cites": [
+[
+3,
+"low-energy beam transport were tuned to A/Q=4",
+"quote"
+],
+[
+2,
+"beam of 12C3+ and 4He1+ ions is accelerated",
+"quote"
+],
+[
+3,
+"helium and carbon ions behave essentially",
+"quote"
+],
+[
+null,
+"12 / 4 = 3 units of mass per charge for a carbon ion with four charges",
+"computed"
+]
+]
+},
+{
+"t": 69.71,
+"e": 88.81,
+"scene": "Ring",
+"cites": [
+[
+null,
+"(4.002053 / 1) / (11.998354 / 3) = 1.00065, from ion masses less the missing electrons",
+"computed"
+],
+[
+3,
+"more or less sensitive to the small mass difference",
+"quote"
+],
+[
+3,
+"resulting in the reasonably flat helium to carbon ratio",
+"quote"
+],
+[
+8,
+"over the spill duration of 2 s",
+"quote"
+],
+[
+7,
+"Fig. 4(b) helium fraction about 54 percent across the spill",
+"figure"
+]
+]
+},
+{
+"t": 88.81,
+"e": 109.78,
+"scene": "Range",
+"cites": [
+[
+null,
+"force ratio (6 / 2)^2 = 9 and mass ratio 12 / 4 = 3, so range ratio 9 / 3 = 3",
+"computed"
+],
+[
+2,
+"helium ions have three times the range of carbon ions",
+"quote"
+]
+]
+},
+{
+"t": 109.78,
+"e": 131.99,
+"scene": "Range",
+"cites": [
+[
+8,
+"225 MeV/u for different helium",
+"quote"
+],
+[
+8,
+"Fig. 5(a) peaks near 104 mm and 318 mm",
+"figure"
+],
+[
+null,
+"318 - 104 = 214 mm, about two hundred",
+"computed"
+]
+]
+},
+{
+"t": 131.99,
+"e": 164.59,
+"scene": "Stack",
+"cites": [
+[
+3,
+"three parallel plate",
+"quote"
+],
+[
+4,
+"IC1 served to normalize the signals",
+"quote"
+],
+[
+4,
+"the helium ion Bragg peak in IC3",
+"quote"
+],
+[
+3,
+"three 50 mm blocks of PMMA",
+"quote"
+],
+[
+4,
+"adjusting RS1 and RS2",
+"quote"
+],
+[
+null,
+"318 - 104 = 214 mm, more than twenty centimetres",
+"computed"
+]
+]
+},
+{
+"t": 164.59,
+"e": 177.99,
+"scene": "Stack",
+"cites": [
+[
+8,
+"marginally affected by approximately doubling",
+"quote"
+],
+[
+8,
+"delivered treatment dose is therefore robust against",
+"quote"
+],
+[
+7,
+"Fig. 4(c) carbon and helium chamber signals on day 1",
+"figure"
+]
+]
+},
+{
+"t": 177.99,
+"e": 196.77,
+"scene": "Tail",
+"cites": [
+[
+4,
+"fragment background ",
+"quote"
+],
+[
+8,
+"Fig. 5(a) inset, low and medium helium points",
+"figure"
+]
+]
+},
+{
+"t": 196.77,
+"e": 220.93,
+"scene": "Tail",
+"cites": [
+[
+9,
+"c=3.11",
+"quote"
+],
+[
+null,
+"3.11 - 1 = 2.11, the number of tails left after the subtraction",
+"computed"
+]
+]
+},
+{
+"t": 220.93,
+"e": 229.83,
+"scene": "Tail",
+"cites": [
+[
+9,
+"7.7% or 24.0%",
+"quote"
+],
+[
+null,
+"7.7 rounds to 8 helium ions per hundred carbon ions",
+"computed"
+]
+]
+},
+{
+"t": 229.83,
+"e": 245.11,
+"scene": "Ball",
+"cites": [
+[
+5,
+"A ø6 cm PMMA sphere",
+"quote"
+],
+[
+5,
+"beam stopped in the UCL detector, while the helium",
+"quote"
+],
+[
+5,
+"ions stopped in the CNAO detector",
+"quote"
+]
+]
+},
+{
+"t": 245.11,
+"e": 270.85,
+"scene": "Ball",
+"cites": [
+[
+10,
+"sphere unobstructed is clearly visible in both detectors",
+"quote"
+],
+[
+10,
+"the shape of the PMMA ball is visible both in the",
+"quote"
+],
+[
+5,
+"2 mm spot spacing",
+"quote"
+],
+[
+3,
+"was increased to about 1:1 between carbon and helium",
+"quote"
+],
+[
+5,
+"for this measurement, to avoid issues from",
+"quote"
+]
+]
+},
+{
+"t": 270.85,
+"e": 293.0,
+"scene": "Image",
+"cites": [
+[
+6,
+"the patient’s proximal chest wall",
+"quote"
+],
+[
+6,
+"represented the patient’s back",
+"quote"
+],
+[
+10,
+"The 30 mm diameter ball is",
+"quote"
+],
+[
+null,
+"30 mm is three centimetres",
+"computed"
+]
+]
+},
+{
+"t": 293.0,
+"e": 317.59,
+"scene": "Image",
+"cites": [
+[
+11,
+"Table 1: Position",
+"quote"
+],
+[
+11,
+"Table 1 shifts 0.98, 2.08 and 5.47 mm, and the 1.24 mm sheet",
+"figure"
+],
+[
+10,
+"observed R80 shift was 1.38 mm and 0.44 mm",
+"quote"
+],
+[
+11,
+"Fig. 8(b) light curves",
+"figure"
+]
+]
+},
+{
+"t": 317.59,
+"e": 341.4,
+"scene": "Infer",
+"cites": [
+[
+13,
+"factor of ~3 lower density compared",
+"quote"
+],
+[
+13,
+"about three times less for the helium beam inside the",
+"quote"
+],
+[
+13,
+"occurring distal to the target, even if the carbon ion",
+"quote"
+],
+[
+13,
+"Bragg peak position remains unchanged",
+"quote"
+]
+]
+},
+{
+"t": 341.4,
+"e": 368.07,
+"scene": "Infer",
+"cites": [
+[
+7,
+"a direct physics-based mapping is insufficient",
+"quote"
+],
+[
+7,
+"output the carbon ion’s 80% dose",
+"quote"
+],
+[
+6,
+"data of 17 patients",
+"quote"
+],
+[
+12,
+"spot range prediction had a mean accuracy of 2.9 mm",
+"quote"
+],
+[
+12,
+"average improvement of 44% compared to assuming",
+"quote"
+],
+[
+12,
+"Table 2 errors 1.62, 1.27, 2.52, 6.60, 2.54 mm and gains 40, 46, 59, 33, 41 percent over the 5 folds",
+"figure"
+]
+]
+},
+{
+"t": 368.07,
+"e": 395.03,
+"scene": "Compare",
+"cites": [
+[
+2,
+"remain limited by low signal statistics or insufficient",
+"quote"
+],
+[
+null,
+"carbon eleven half-life 20.4 minutes (nuclear data tables, not in the paper), rounded to twenty",
+"computed"
+]
+]
+},
+{
+"t": 395.03,
+"e": 429.93,
+"scene": "Compare",
+"cites": [
+[
+5,
+"one image per pencil beam",
+"quote"
+],
+[
+11,
+"corresponds to less than 0.5% of the",
+"quote"
+],
+[
+null,
+"10 percent helium share: p11 gives \"10% concentration\" for that dose",
+"computed"
+],
+[
+13,
+"the helium beam integrates also all range",
+"quote"
+],
+[
+13,
+"certain beam directions over others",
+"quote"
+],
+[
+13,
+"have not been the case, if a lateral field was chosen",
+"quote"
+],
+[
+13,
+"This issue can easily be overcome by adding a bolus",
+"quote"
+],
+[
+null,
+"a block of plastic adds its thickness to the carbon range and three times that to the helium range",
+"computed"
+],
+[
+11,
+"a lung cancer patient",
+"quote"
+]
+]
+},
+{
+"t": 429.93,
+"e": 450.09,
+"scene": "Recap",
+"cites": [
+[
+2,
+"helium ions have three times the range of carbon ions",
+"quote"
+],
+[
+3,
+"low-energy beam transport were tuned to A/Q=4",
+"quote"
+],
+[
+2,
+"position detection to better than 0.5 mm accuracy",
+"quote"
+]
+]
+},
+{
+"t": 450.09,
+"e": 478.52,
+"scene": "Recap",
+"cites": [
+[
+3,
+"oxygen contamination was present, likely originating",
+"quote"
+],
+[
+3,
+"In all experiments, a 5% to 7%",
+"quote"
+],
+[
+13,
+"which must be eliminated for clinical translation",
+"quote"
+],
+[
+3,
+"was increased to about 1:1 between carbon and helium",
+"quote"
+],
+[
+null,
+"a 20 percent helium share, the paper's approximate maximum (p3), is a fifth of one to one",
+"computed"
+],
+[
+6,
+"investigated in silico",
+"quote"
+]
+]
+}
+]
+},
 {
 "id": "pet_dl_recon",
 "title": "Deep Learning for PET Image Reconstruction",
