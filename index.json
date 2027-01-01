@@ -1,5 +1,5 @@
 {
-"generated": 1798821913,
+"generated": 1798844740,
 "playlists": [
 {
 "name": "PET reading",
@@ -25,6 +25,127 @@
 }
 ],
 "videos": [
+{
+"id": "adjoint_light",
+"title": "Geometry-conditioned differentiable surrogate with adjoint Monte Carlo sampling for…",
+"dur": 62.9,
+"v": "4d037feb2490",
+"size": 9649891,
+"src": "https://explainers-media.daniel-chahine004.workers.dev/adjoint_light/4d037feb2490.mp4",
+"thumb": "https://explainers-media.daniel-chahine004.workers.dev/adjoint_light/4d037feb2490.jpg",
+"small": "https://explainers-media.daniel-chahine004.workers.dev/adjoint_light/21c8d0278a02-s.mp4",
+"issue": 81,
+"notes": 0,
+"added": 1798844740,
+"updated": 1798844740,
+"reels": [
+"r0-4d037feb2490.jpg",
+"av-4d037feb2490.jpg"
+],
+"vtt": "https://explainers-media.daniel-chahine004.workers.dev/adjoint_light/4d037feb2490.vtt",
+"chapters": [
+[
+"Reel",
+0.0
+]
+],
+"paper": {
+"cite": "Pepa et al. · arXiv 2026",
+"url": "https://arxiv.org/abs/2611.30580"
+},
+"sources": [
+{
+"t": 0.32,
+"e": 7.86,
+"scene": "Reel",
+"cites": [
+[
+6,
+"about 1% reach the port",
+"quote"
+]
+]
+},
+{
+"t": 7.86,
+"e": 16.83,
+"scene": "Reel",
+"cites": [
+[
+5,
+"Each root scores every voxel that is crossed by one of its branches",
+"quote"
+],
+[
+5,
+"a single run gives the response for all possible emission points at once",
+"quote"
+]
+]
+},
+{
+"t": 16.83,
+"e": 24.46,
+"scene": "Reel",
+"cites": [
+[
+2,
+"trained on an atlas of adjoint fields, predicts the response of a new design in milliseconds",
+"quote"
+],
+[
+7,
+"training on 628 geometries",
+"quote"
+]
+]
+},
+{
+"t": 24.46,
+"e": 39.42,
+"scene": "Reel",
+"cites": [
+[
+8,
+"the ratio is 0.999 ± 0.003, the RMS deviation of 1.9% equals the Geant4",
+"quote"
+],
+[
+8,
+"The network yields no offset (1.002 ± 0.004)",
+"quote"
+],
+[
+8,
+"values scatter more, by 3.2% RMS",
+"quote"
+]
+]
+},
+{
+"t": 39.42,
+"e": 66.57,
+"scene": "Reel",
+"cites": [
+[
+11,
+"For the main dimensions the derivatives agree in sign and to 9% RMS",
+"quote"
+],
+[
+11,
+"the correlation within this family is 0.1, and the network has the wrong sign for four of twelve",
+"quote"
+],
+[
+13,
+"changes of the guide path and timing optimization should use the adjoint",
+"quote"
+]
+]
+}
+]
+},
 {
 "id": "optiflow",
 "title": "Fast and Differentiable Optical Photon Transport for Scintillation Detectors Using Flow…",
