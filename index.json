@@ -1,5 +1,5 @@
 {
-"generated": 1798385964,
+"generated": 1798821913,
 "playlists": [
 {
 "name": "PET reading",
@@ -25,6 +25,157 @@
 }
 ],
 "videos": [
+{
+"id": "optiflow",
+"title": "Fast and Differentiable Optical Photon Transport for Scintillation Detectors Using Flow…",
+"dur": 61.6,
+"v": "6b0bb653ec48",
+"size": 13476980,
+"src": "https://explainers-media.daniel-chahine004.workers.dev/optiflow/6b0bb653ec48.mp4",
+"thumb": "https://explainers-media.daniel-chahine004.workers.dev/optiflow/6b0bb653ec48.jpg",
+"small": "https://explainers-media.daniel-chahine004.workers.dev/optiflow/189b44d8ae65-s.mp4",
+"issue": 80,
+"notes": 0,
+"added": 1798821913,
+"updated": 1798821913,
+"reels": [
+"r0-6b0bb653ec48.jpg",
+"av-6b0bb653ec48.jpg"
+],
+"vtt": "https://explainers-media.daniel-chahine004.workers.dev/optiflow/6b0bb653ec48.vtt",
+"chapters": [
+[
+"Reel",
+0.0
+]
+],
+"paper": {
+"cite": "Bae et al. · IEEE NSS/MIC 2025",
+"url": "https://doi.org/10.1109/NSS/MIC/RTSD57106.2025.11287589"
+},
+"sources": [
+{
+"t": 0.34,
+"e": 13.54,
+"scene": "Reel",
+"cites": [
+[
+1,
+"Monte Carlo simulation of optical photon transport is critical for modeling scintillation detectors",
+"quote"
+],
+[
+1,
+"but is computationally expensive.",
+"quote"
+]
+]
+},
+{
+"t": 13.54,
+"e": 21.23,
+"scene": "Reel",
+"cites": [
+[
+1,
+"We propose OptiFlow, a flow-matching based generative",
+"quote"
+],
+[
+1,
+"modeling that approximates terminal photon distributions from γ-interaction positions and crystal",
+"quote"
+]
+]
+},
+{
+"t": 21.23,
+"e": 34.58,
+"scene": "Reel",
+"cites": [
+[
+1,
+"We propose OptiFlow, a flow-matching based generative",
+"quote"
+],
+[
+1,
+"Leveraging Flow Matching and Rectified Flow, OptiFlow generates high-fidelity",
+"quote"
+],
+[
+1,
+"samples with just a few ODE steps, outperforming GAN-based baselines in both accuracy and",
+"quote"
+],
+[
+1,
+"scalability while maintaining stable training dynamics.",
+"quote"
+]
+]
+},
+{
+"t": 34.58,
+"e": 45.24,
+"scene": "Reel",
+"cites": [
+[
+1,
+"scalability while maintaining stable training dynamics. Beyond forward sampling, OptiFlow’s",
+"quote"
+],
+[
+1,
+"differentiable architecture enables gradient-based inverse inference, allowing applications such as",
+"quote"
+],
+[
+1,
+"interaction localization and paving the way for detector optimization.",
+"quote"
+]
+]
+},
+{
+"t": 45.24,
+"e": 65.74,
+"scene": "Reel",
+"cites": [
+[
+1,
+"samples with just a few ODE steps, outperforming GAN-based baselines in both accuracy and",
+"quote"
+],
+[
+1,
+"differentiable architecture enables gradient-based inverse inference, allowing applications such as",
+"quote"
+],
+[
+null,
+"1 page, the length of src/paper.pdf",
+"computed"
+],
+[
+1,
+"interaction localization and paving the way for detector optimization. Although only crystal",
+"quote"
+],
+[
+1,
+"dimensions are introduced as conditioning parameters, the framework is easily extendable to",
+"quote"
+],
+[
+1,
+"include additional properties such as refractive indices or surface reflectivities.",
+"quote"
+]
+]
+}
+]
+},
 {
 "id": "mixed_beam",
 "title": "Mixed Ion Beams Enable Simultaneous Treatment and Real-Time Imaging in Carbon Ion Therapy",
