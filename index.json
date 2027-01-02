@@ -1,5 +1,5 @@
 {
-"generated": 1798863105,
+"generated": 1798899009,
 "playlists": [
 {
 "name": "PET detectors",
@@ -87,6 +87,7 @@
 "rib_pet_dose",
 "c12_pet_dose",
 "pet_dose_model",
+"pet_fit_story",
 "pet_proton_dose_dl",
 "prototwin_pet",
 "mixed_beam",
@@ -176,6 +177,7 @@
 "rib_pet_dose",
 "c12_pet_dose",
 "pet_dose_model",
+"pet_fit_story",
 "pet_proton_dose_dl",
 "prototwin_pet",
 "mixed_beam"
@@ -207,6 +209,64 @@
 }
 ],
 "videos": [
+{
+"id": "pet_fit_story",
+"title": "How the PET-to-dose fit works, on one real fit",
+"plain": "Watch our PET-to-dose fit happen",
+"dur": 205.8,
+"v": "c33834425433",
+"size": 37500519,
+"src": "https://explainers-media.daniel-chahine004.workers.dev/pet_fit_story/c33834425433.mp4",
+"thumb": "https://explainers-media.daniel-chahine004.workers.dev/pet_fit_story/c33834425433.jpg",
+"small": "https://explainers-media.daniel-chahine004.workers.dev/pet_fit_story/ffccedba5338-s.mp4",
+"issue": 83,
+"notes": 0,
+"added": 1798899009,
+"updated": 1798899009,
+"reels": [
+"r0-c33834425433.jpg",
+"r1-c33834425433.jpg",
+"r2-c33834425433.jpg",
+"r3-c33834425433.jpg",
+"r4-c33834425433.jpg",
+"r5-c33834425433.jpg",
+"r6-c33834425433.jpg",
+"av-c33834425433.jpg"
+],
+"vtt": "https://explainers-media.daniel-chahine004.workers.dev/pet_fit_story/c33834425433.vtt",
+"chapters": [
+[
+"Buildup",
+0.0
+],
+[
+"Frames",
+24.033
+],
+[
+"Blocks",
+46.833
+],
+[
+"Fit image",
+62.133
+],
+[
+"Fit",
+91.267
+],
+[
+"All frames",
+117.383
+],
+[
+"Dose",
+128.05
+]
+],
+"paper": null,
+"sources": []
+},
 {
 "id": "gate_light",
 "title": "A new actor for ultrafast optical Monte Carlo simulations in GATE10",
