@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><script src="config.js?v=df972c87"></script><script src="site.js?v=df972c87"></script><script src="live.js?v=df972c87" defer></script><link rel="alternate" type="application/rss+xml" title="Explainers" href="feed.xml"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" type="image/png" sizes="192x192" href="icon-192.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><script src="config.js?v=a0a547af"></script><script src="site.js?v=a0a547af"></script><script src="live.js?v=a0a547af" defer></script><link rel="alternate" type="application/rss+xml" title="Explainers" href="feed.xml"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" type="image/png" sizes="192x192" href="icon-192.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Explainers</title>
 <style>
 :root{--bg:#0e1015;--card:#171a21;--line:#262a33;--text:#e8e6e1;--mute:#9a9ca3;--acc:#e8915a}
@@ -18,6 +18,14 @@ h2{font-size:17px;margin:22px 0 10px;font-weight:600;cursor:pointer;user-select:
 .new{position:absolute;left:8px;top:8px;background:var(--acc);color:#111;padding:1px 7px;border-radius:4px;font-size:12px;font-weight:600}.new.upd{background:#6fd1a0}
 .bar{position:absolute;left:0;bottom:0;height:3px;background:var(--acc)}
 .meta{padding:10px 12px 12px}.t{font-weight:600}.s{color:var(--mute);font-size:13px;margin-top:4px}
+#count:empty{display:none}#who{white-space:nowrap}.home h2,.view h2{cursor:default;margin:13px 0 6px;display:flex;justify-content:space-between}.home h2::before,.view h2::before{content:none}.home h2 a,.up{color:var(--acc);text-decoration:none;font-weight:500;cursor:pointer}
+.home{max-width:760px;margin:auto}.view{max-width:760px;margin:auto}.view h1{margin:8px 0 6px}.up{display:inline-block;padding:6px 0}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 10px 10px;font:inherit;font-size:14px;font-weight:600;color:var(--text);text-align:left;cursor:pointer;min-width:0;display:flex;flex-direction:column}.tile .prog{margin-top:auto}.tile .s{padding-bottom:5px}.trio .tile{font-size:13px;white-space:nowrap}
+.tile .s,.row .s{font-weight:400;margin-top:1px}.trio .tile{background:#1b2230}.prog{height:3px;background:var(--line);border-radius:2px;margin-top:6px;overflow:hidden}.prog i{display:block;height:3px;background:var(--acc)}
+.duo .card .meta{padding:7px 10px 9px}.duo .card .t{font-size:14px;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.row{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);cursor:pointer}.row .th{width:104px;flex:none;border-radius:7px;overflow:hidden}.row .dur{right:4px;bottom:4px;font-size:11px;padding:0 5px}
+.row .tx{flex:1;min-width:0}.num{flex:none;width:34px;height:44px;background:none;border:0;color:var(--mute);font:inherit;cursor:pointer;padding:0}.num.ok{color:#35c4b0}.tag{color:var(--acc);font-size:13px;font-weight:600}
 #player{position:fixed;inset:0;background:#000;display:none;flex-direction:column;z-index:9}
 #player.on{display:flex}#player video{flex:1;width:100%;min-height:0;background:#000}
 #pbar{display:flex;gap:10px;align-items:center;padding:10px 16px;background:#111;flex-wrap:wrap}
@@ -47,7 +55,8 @@ h2{font-size:17px;margin:22px 0 10px;font-weight:600;cursor:pointer;user-select:
 .src .ts{color:var(--acc);cursor:pointer;font-variant-numeric:tabular-nums}.src .sc{color:var(--mute);font-size:12px;margin-left:8px}
 .src .w{margin-top:6px}.src .pg{color:var(--mute);font-size:12px}.src a.pg{color:var(--acc)}
 .nb{position:absolute;right:8px;top:8px;background:#e05d5d;color:#fff;padding:1px 7px;border-radius:4px;font-size:12px;font-weight:600}
-@media (max-width:700px){#pbar{gap:6px;padding:8px 10px}#pbar button,#pbar select,#pbar a{padding:6px 9px;font-size:14px}
+body.in header{display:none}
+@media (max-width:700px){#q{width:100%}header{padding:12px 16px 0;row-gap:8px}main{padding-bottom:16px}.tile{padding:6px 10px 8px}#pbar{gap:6px;padding:8px 10px}#pbar button,#pbar select,#pbar a{padding:6px 9px;font-size:14px}
   #back{order:-2}#ptitle{order:-1;flex-basis:calc(100% - 90px)}#pbar select{max-width:150px}#pbody{flex-direction:column}
   #pbody video{flex:0 0 auto;aspect-ratio:16/9;height:auto;margin:auto 0}#pbody.tall video{flex:1 1 0;min-height:0;aspect-ratio:auto}#pbody.under video{margin-bottom:0}#pbody.under #capline{margin-bottom:auto}#notes,#srcs{width:100%;max-height:45vh;border-left:0;border-top:1px solid #262a33}}
 </style></head><body>
@@ -96,23 +105,65 @@ function section(name,n,cards){const s=document.createElement('section'),h=docum
   const k=name||'All videos';if(folded(k)&&!document.getElementById('q').value)s.className='fold';
   h.onclick=()=>{const f=s.classList.toggle('fold');try{localStorage.setItem('fold:'+k,f?'1':'0')}catch(e){}};
   g.className='grid';g.append(...cards);s.append(h,g);return s}
-function render(){const q=document.getElementById('q').value.toLowerCase(),by=Object.fromEntries(list.map(v=>[v.id,v]));
+// --- the shelved home (shelves.json): catch up, projects, topics; each opens to a list of its own (#s=name)
+const mmss=s=>s>90?Math.round(s/60)+' min':Math.round(s)+' s',nameOf=v=>v.plain||v.title;
+const done=v=>{const d=ls('done:'+v.id,null);return d===null?seenAt(v.id)!==null&&!pos(v.id)||pos(v.id)>.95*v.dur:d==='1'};
+const half=v=>!done(v)&&pos(v.id)>5,fresh=v=>!done(v)&&!half(v);
+const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e};
+const view=()=>{const m=location.hash.match(/^#s=(.+)$/);return m?decodeURIComponent(m[1]):null};
+const openShelf=n=>{history.pushState(null,'','#s='+encodeURIComponent(n));document.getElementById('q').value='';render();scrollTo(0,0)};
+function poster(v){const t=el('div','th'),i=el('img');i.loading='lazy';i.alt='';i.src=v.thumb;t.append(i,el('span','dur',mmss(v.dur)));
+  if(half(v)){const b=el('div','bar');b.style.width=100*pos(v.id)/v.dur+'%';t.append(b)}return t}
+function act(e,f){e.tabIndex=0;e.onclick=f;e.onkeydown=k=>{if(k.key==='Enter'&&k.target===e)f()};return e}
+function big(v){const c=el('div','card'),m=el('div','meta');m.append(el('div','t',nameOf(v)),el('div','s',half(v)?mmss(v.dur-pos(v.id))+' left':'added '+new Date(v.born*1000).toLocaleDateString(undefined,{day:'numeric',month:'short'})));
+  c.append(poster(v),m);return act(c,()=>play(v))}
+function progress(vs){const d=vs.filter(done).length,b=el('div','prog'),i=el('i');i.style.width=100*d/Math.max(1,vs.length)+'%';b.append(i);return [el('div','s',d+' of '+vs.length+' watched'),b]}
+// one video in a list; its number (or tick) is a button that marks it watched or not
+function row(v,k,pl,tag){const r=el('div','row'),x=el('div','tx'),b=el('button','num'+(done(v)?' ok':''),done(v)?'✓':k||'○');
+  b.title=b.ariaLabel=done(v)?'Mark as not watched':'Mark as watched';b.onclick=e=>{e.stopPropagation();lset('done:'+v.id,done(v)?'0':'1');render()};
+  if(tag)x.append(el('div','tag',tag));x.append(el('div','t',nameOf(v)));
+  x.append(el('div','s',(v.paper&&v.paper.cite)||'added '+new Date(v.born*1000).toLocaleDateString(undefined,{day:'numeric',month:'short'})));
+  r.append(b,poster(v),x);return act(r,()=>play(v,pl))}
+function shelf(title,...kids){const s=el('section'),h=el('h2','',title);s.append(h,...kids);return s}
+const mine=()=>ls('mine','')==='1';   // the projects are the owner's: shown once signed in as the owner, or after opening #mine
+function members(n){const p=pls.find(p=>p.name===n);return p?order(p):[]}
+function home(){const h=el('div','home'),recent=(a,b)=>+ls('at:'+b.id,0)-+ls('at:'+a.id,0),born=(a,b)=>b.born-a.born;
+  const going=list.filter(half).sort(recent),unseen=list.filter(fresh).sort(born),two=[...going.slice(0,1),...unseen,...going.slice(1)].slice(0,2);
+  const n=unseen.filter(v=>Date.now()/1000-v.born<NEWDAYS*86400).length;
+  if(two.length){const d=el('div','duo'),s=shelf('Catch up',d),a=el('a','',(n?n+' new':'all')+' ›');d.append(...two.map(big));act(a,()=>openShelf('Catch up'));s.firstChild.append(a);h.append(s)}
+  const tile=p=>{const t=el('button','tile',p.name),vs=order(p);t.append(...(p.kind==='project'?[el('div','s',vs.length+(vs.length===1?" video":" videos"))]:progress(vs)));t.onclick=()=>openShelf(p.name);return t};
+  const pr=pls.filter(p=>p.kind==='project');if(pr.length&&mine()){const d=el('div','trio');d.append(...pr.map(tile));h.append(shelf('For your work',d))}
+  const d=el('div','duo');d.append(...pls.filter(p=>p.kind!=='project').map(tile));const s=shelf('Learn a topic',d);h.append(s);
+  const on=new Set(pls.filter(p=>p.kind==='topic').flatMap(p=>p.ids)),off=list.filter(v=>!on.has(v.id));
+  if(off.length)h.append(shelf('Not sorted yet',...off.map(v=>row(v))));return h}
+function opened(n){const w=el('div','view'),up=el('a','up','‹ Explainers');act(up,()=>{history.pushState(null,'',location.pathname+location.search);render();scrollTo(0,0)});w.append(up,el('h1','',n));
+  if(n==='Catch up'){const g=list.filter(half).sort((a,b)=>+ls('at:'+b.id,0)-+ls('at:'+a.id,0)),f=list.filter(fresh).sort((a,b)=>b.born-a.born);
+    if(g.length)w.append(shelf('Half watched',...g.map(v=>row(v))));if(f.length)w.append(shelf('Not watched, newest first',...f.map(v=>row(v))));return w}
+  const vs=members(n),next=vs.findIndex(v=>!done(v));w.append(...progress(vs));
+  vs.forEach((v,i)=>w.append(row(v,i+1,n,i===next?(i?'Next':'Start here'):'')));return w}
+function found(q){const w=el('div','view'),words=q.split(/\s+/).filter(Boolean);
+  const text=v=>[v.title,v.plain,v.id,v.paper&&v.paper.cite,...pls.filter(p=>p.ids.includes(v.id)).map(p=>p.name)].join(' ').toLowerCase();
+  const hits=list.filter(v=>{const t=text(v);return words.every(x=>t.includes(x))});w.append(shelf(hits.length+(hits.length===1?' video':' videos'),...hits.map(v=>row(v))));return w}
+function shelved(){const q=document.getElementById('q'),n=view(),t=q.value.trim().toLowerCase();q.placeholder='Search '+list.length+' videos';document.body.classList.toggle('in',!!n&&!t);
+  grid.replaceChildren(t?found(t):n?opened(n):home())}
+function render(){if(pls.some(p=>p.kind==='topic'))return shelved();
+  const q=document.getElementById('q').value.toLowerCase(),by=Object.fromEntries(list.map(v=>[v.id,v]));
   const hit=v=>v.title.toLowerCase().includes(q)||v.id.includes(q),out=[];
   for(const p of pls){const cards=[];order(p).forEach(v=>{if(hit(v)){const c=card(v);c.dataset.pl=p.name;cards.push(c)}});
     const have=p.ids.filter(id=>by[id]).length;if(cards.length)out.push(section(p.name,have+' of '+p.ids.length+' ready',cards))}
   const shown=list.filter(hit).map(v=>card(v));if(shown.length)out.push(section(pls.length?'All videos':'',null,shown));
   grid.replaceChildren(...out);document.getElementById('count').textContent=list.length+' videos'}
-// a playlist's rendered videos, newest paper first
-function order(p){const by=Object.fromEntries(list.map(v=>[v.id,v]));return p.ids.map(id=>by[id]).filter(Boolean).sort((a,b)=>b.born-a.born)}
+// a playlist's rendered videos, newest paper first; a topic or project keeps its own order
+function order(p){const by=Object.fromEntries(list.map(v=>[v.id,v]));return p.ids.map(id=>by[id]).filter(Boolean).sort((a,b)=>p.kind==="topic"||p.kind==="project"?0:b.born-a.born)}
 function next(){if(!cur||!curPl)return null;const p=pls.find(p=>p.name===curPl);if(!p)return null;
   const o=order(p),i=o.findIndex(v=>v.id===cur.id);return i>=0&&o[i+1]||null}
-function play(v,pl){cur=v;curPl=pl||null;markSeen(v);document.getElementById('ptitle').textContent=v.title;
+function play(v,pl){cur=v;curPl=pl||null;markSeen(v);document.getElementById('ptitle').textContent=nameOf(v);lset('at:'+v.id,Date.now());
   document.getElementById('qual').style.display=v.small?'':'none';
   const pa=document.getElementById('paper');pa.style.display=v.paper&&v.paper.url?'':'none';
   if(v.paper&&v.paper.url){pa.href=v.paper.url;pa.title=v.paper.cite||''}
   load(pos(v.id));loadChapters(v);loadSources(v);player.classList.add('on');
   const u=location.pathname+location.search+'#v='+encodeURIComponent(v.id);   // the address bar holds this video's own link
-  if(!history.state)history.pushState({p:1},'',u);else history.replaceState(history.state,'',u)}
+  if(!history.state||!history.state.p)history.pushState({p:1},'',u);else history.replaceState(history.state,'',u)}
 // speed and captions are remembered per device; the subtitles are fetched and handed over as a blob, so the video
 // itself never needs to be requested with CORS
 const ls=(k,d)=>{try{const v=localStorage.getItem(k);return v===null?d:v}catch(e){return d}},lset=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
@@ -218,15 +269,16 @@ document.getElementById('back').onclick=()=>history.back();
 // Share: the phone's share sheet where there is one, else the link is copied (#v=id opens this video, see refresh)
 document.getElementById('share').onclick=async()=>{if(!cur)return;const b=document.getElementById('share');
   const url=location.origin+location.pathname+'#v='+encodeURIComponent(cur.id);
-  if(navigator.share){try{await navigator.share({title:cur.title,url})}catch(e){}return}
+  if(navigator.share){try{await navigator.share({title:nameOf(cur),url})}catch(e){}return}
   try{await navigator.clipboard.writeText(url);b.textContent='Link copied'}catch(e){prompt('Copy this link:',url);return}
   setTimeout(()=>{b.textContent='Share'},2000)};
-window.onpopstate=()=>{if(cur)close()};
+window.onpopstate=()=>{if(cur)close();else render()};
 vid.ontimeupdate=()=>{if(cur&&Math.floor(vid.currentTime)%5===0)save(cur.id,vid.currentTime)};
-vid.onended=()=>{if(!cur)return;save(cur.id,0);const n=next();if(n)play(n,curPl)};
+vid.onended=()=>{if(!cur)return;save(cur.id,0);lset('done:'+cur.id,'1');const n=next();if(n)play(n,curPl)};
 document.getElementById('q').oninput=render;
 async function refresh(){try{const [n,p]=SITE?await SITE.videos():await Promise.all([fetch('/api/videos').then(r=>r.json()),fetch('/api/playlists').then(r=>r.json())]);
   if(JSON.stringify([n,p])!==JSON.stringify([list,pls])){list=n;pls=p;if(!cur)render()}}catch(e){}
+  if(location.hash==='#mine'){lset('mine','1');history.replaceState(null,'',location.pathname+location.search);render()}
   const m=location.hash.match(/^#v=([^&]+)(?:&t=(\d+))?/);   // a shared link (#v=id) or a reel's Full button (#v=id&t=s)
   if(m&&!(cur&&cur.id===decodeURIComponent(m[1]))){const v=list.find(x=>x.id===decodeURIComponent(m[1]));history.replaceState(null,'',location.pathname+location.search);
     if(v){if(m[2]!==undefined)save(v.id,+m[2]);play(v)}}}
