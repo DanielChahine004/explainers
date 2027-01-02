@@ -1,5 +1,5 @@
 {
-"generated": 1798859022,
+"generated": 1798863105,
 "playlists": [
 {
 "name": "PET detectors",
@@ -48,6 +48,7 @@
 "diff_optical_det",
 "optiflow",
 "adjoint_light",
+"gate_light",
 "plenoptic_scint",
 "celeritas_prs"
 ],
@@ -162,6 +163,7 @@
 "diff_optical_det",
 "optiflow",
 "adjoint_light",
+"gate_light",
 "plenoptic_scint"
 ],
 "kind": "project"
@@ -205,6 +207,173 @@
 }
 ],
 "videos": [
+{
+"id": "gate_light",
+"title": "A new actor for ultrafast optical Monte Carlo simulations in GATE10",
+"plain": "GATE 10 light in minutes instead of days",
+"dur": 67.7,
+"v": "0687a191035a",
+"size": 8048151,
+"src": "https://explainers-media.daniel-chahine004.workers.dev/gate_light/0687a191035a.mp4",
+"thumb": "https://explainers-media.daniel-chahine004.workers.dev/gate_light/0687a191035a.jpg",
+"small": "https://explainers-media.daniel-chahine004.workers.dev/gate_light/0fe12942e1b0-s.mp4",
+"issue": 82,
+"notes": 0,
+"added": 1798863105,
+"updated": 1798863105,
+"reels": [
+"r0-0687a191035a.jpg",
+"av-0687a191035a.jpg"
+],
+"vtt": "https://explainers-media.daniel-chahine004.workers.dev/gate_light/0687a191035a.vtt",
+"chapters": [
+[
+"Reel",
+0.0
+]
+],
+"paper": {
+"cite": "Naunheim et al. · arXiv 2026",
+"url": "https://arxiv.org/abs/2612.07884"
+},
+"sources": [
+{
+"t": 0.42,
+"e": 12.84,
+"scene": "Reel",
+"cites": [
+[
+2,
+"releases about 4000 to 13 000 scintillation photons",
+"quote"
+],
+[
+2,
+"of which only a fraction reaches the photosensor",
+"quote"
+],
+[
+2,
+"more optical interfaces and more reflections",
+"quote"
+]
+]
+},
+{
+"t": 12.84,
+"e": 27.07,
+"scene": "Reel",
+"cites": [
+[
+4,
+"Geant4 continues to handle all non-optical particle transport",
+"quote"
+],
+[
+4,
+"Every energy deposition in the scintillation",
+"quote"
+],
+[
+4,
+"the actor estimates the number of detected photons",
+"quote"
+],
+[
+4,
+"is stored as a map on a grid",
+"quote"
+],
+[
+4,
+"model is responsible for the optical photons",
+"quote"
+]
+]
+},
+{
+"t": 27.07,
+"e": 38.9,
+"scene": "Reel",
+"cites": [
+[
+7,
+"whether the Wasserstein distance between the actor and reference runs falls within the natural statistical fluctuation",
+"quote"
+],
+[
+9,
+"on average 3.6 of the 72 reference–actor distances",
+"quote"
+],
+[
+9,
+"× 0.05",
+"quote"
+],
+[
+9,
+"only one orange tick appears in the gray area",
+"quote"
+]
+]
+},
+{
+"t": 38.9,
+"e": 55.75,
+"scene": "Reel",
+"cites": [
+[
+1,
+"which would take about 17 days with the reference, finishes in about 6 min",
+"quote"
+],
+[
+1,
+"13 × 13 LSO array with 106",
+"quote"
+],
+[
+1,
+"On one CPU thread and one GPU",
+"quote"
+],
+[
+1,
+"from about 140 for a single crystal to 4000 for the 13 × 13 array",
+"quote"
+]
+]
+},
+{
+"t": 55.75,
+"e": 72.69,
+"scene": "Reel",
+"cites": [
+[
+2,
+"only valid for the detector configuration used during training",
+"quote"
+],
+[
+20,
+"we do not discuss building and training the models",
+"quote"
+],
+[
+9,
+"we use the models and the efficiency map of the 13 × 13 array for all segmentations",
+"quote"
+],
+[
+9,
+"not physically meaningful",
+"quote"
+]
+]
+}
+]
+},
 {
 "id": "adjoint_light",
 "title": "Geometry-conditioned differentiable surrogate with adjoint Monte Carlo sampling for…",
