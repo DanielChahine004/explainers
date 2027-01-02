@@ -133,6 +133,7 @@
 			h.insertBefore(b, document.getElementById("q"));
 		}
 		const login = await me();
+		if (login && C.repo && login === C.repo.split("/")[0]) ls.set("mine", 1);   // the owner: the catalogue shows their projects
 		b.textContent = login ? "@" + login : "Sign in to comment";
 		b.title = login ? "Signed in with GitHub (tap to sign out)" : "Notes are GitHub comments: sign in to leave one";
 		b.onclick = (e) => { e.preventDefault(); if (login) { if (confirm("Sign out?")) signOut(); } else signIn(); };
