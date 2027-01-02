@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><script src="config.js?v=f8b7e648"></script><script src="site.js?v=f8b7e648"></script><script src="live.js?v=f8b7e648" defer></script><link rel="alternate" type="application/rss+xml" title="Explainers" href="feed.xml"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" type="image/png" sizes="192x192" href="icon-192.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><script src="config.js?v=5acdf237"></script><script src="site.js?v=5acdf237"></script><script src="live.js?v=5acdf237" defer></script><link rel="alternate" type="application/rss+xml" title="Explainers" href="feed.xml"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" type="image/png" sizes="192x192" href="icon-192.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Explainers</title>
 <style>
 :root{--bg:#0e1015;--card:#171a21;--line:#262a33;--text:#e8e6e1;--mute:#9a9ca3;--acc:#e8915a}
@@ -31,6 +31,7 @@ section>.row,.view>.row{display:flex;align-items:center;gap:10px;padding:8px 0;b
 #pbar{display:flex;gap:10px;align-items:center;padding:10px 16px;background:#111;flex-wrap:wrap}
 #pbar button,#pbar select,#pbar a{background:#222;color:var(--text);border:1px solid #333;border-radius:8px;padding:8px 14px;font:inherit;cursor:pointer;text-decoration:none}
 #pbar select{max-width:220px;padding:8px 10px}#pbar .on{border-color:var(--acc);color:var(--acc)}
+#ptools{display:contents}#nadd{display:none}
 #ptitle{flex:1;min-width:120px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .cite{font-style:italic}video::cue{font-size:clamp(14px,2.6vw,28px);background:#000b}
 #pbody{flex:1;display:flex;min-height:0}
@@ -57,19 +58,21 @@ section>.row,.view>.row{display:flex;align-items:center;gap:10px;padding:8px 0;b
 .nb{position:absolute;right:8px;top:8px;background:#e05d5d;color:#fff;padding:1px 7px;border-radius:4px;font-size:12px;font-weight:600}
 body.in header{display:none}
 @media (max-width:700px){#q{width:100%}header{padding:12px 16px 0;row-gap:8px}main{padding-bottom:16px}.tile{padding:6px 10px 8px}#pbar{gap:6px;padding:8px 10px}#pbar button,#pbar select,#pbar a{padding:6px 9px;font-size:14px}
-  #back{order:-2}#ptitle{order:-1;flex-basis:calc(100% - 90px)}#pbar select{max-width:150px}#pbody{flex-direction:column}
+  #back{order:-2}#ptitle{order:-1;flex-basis:calc(100% - 90px)}#pbar select{max-width:none;flex:1 0 100%}
+  /* one even row whatever is in it: each button takes its text plus an equal share of what is left */
+  #ptools{display:flex;flex:1 0 100%;gap:5px}#pbar #ptools>*{flex:1 1 auto;padding:7px 0;text-align:center;font-size:13px;white-space:nowrap}#pbar #nbtn{display:none}#nadd{display:block}#pbody{flex-direction:column}
   #pbody video{flex:0 0 auto;aspect-ratio:16/9;height:auto;margin:auto 0}#pbody.tall video{flex:1 1 0;min-height:0;aspect-ratio:auto}#pbody.under video{margin-bottom:0}#pbody.under #capline{margin-bottom:auto}#notes,#srcs{width:100%;max-height:45vh;border-left:0;border-top:1px solid #262a33}}
 </style></head><body>
 <header><h1>Explainers</h1><span id="count"></span><a id="reels" href="/reels">Reels &rsaquo;</a><input id="q" placeholder="Search" aria-label="Search"></header>
 <main id="grid"></main>
 <div id="player"><div id="pbar"><button id="back">&larr; Back</button><span id="ptitle"></span>
-<select id="chap" aria-label="Jump to a scene"></select><button id="spd" title="Playback speed">1&times;</button>
+<select id="chap" aria-label="Jump to a scene"></select><div id="ptools"><button id="spd" title="Playback speed">1&times;</button>
 <button id="cc" title="Captions (c)">CC</button><button id="qual"></button>
 <a id="paper" target="_blank" rel="noopener">Paper &#8599;</a>
 <button id="sbtn" title="Where the narration's facts come from in the paper (lit while one is being said)">Sources</button>
-<button id="share" title="Share a link that opens this video">Share</button><button id="nbtn" title="Note at this moment (n)">Note</button><button id="ntog">Notes</button></div>
+<button id="share" title="Share a link that opens this video">Share</button><button id="nbtn" title="Note at this moment (n)">Note</button><button id="ntog">Notes</button></div></div>
 <div id="pbody"><video id="vid" controls playsinline preload="metadata" onloadedmetadata="this.parentNode.classList.toggle('tall',this.videoHeight>this.videoWidth)"></video><div id="capline" aria-live="off"></div>
-<div id="notes"><div class="hd"><b>Feedback</b><button id="nclose">Hide</button></div><div id="nlist"></div>
+<div id="notes"><div class="hd"><b>Feedback</b><button id="nadd">Add note</button><button id="nclose">Hide</button></div><div id="nlist"></div>
 <div id="nform"><div class="row"><span id="nat"></span></div>
 <textarea id="ntext" placeholder="What should change here? (Enter saves, Shift+Enter for a new line)"></textarea>
 <div class="row"><button id="nsave">Save</button><button id="ncancel">Cancel</button></div></div></div>
@@ -187,7 +190,7 @@ async function loadCaptions(v){vid.querySelectorAll('track').forEach(t=>t.remove
     capUrl=URL.createObjectURL(new Blob([await r.text()],{type:'text/vtt'}));capFor=v.vtt}catch(e){b.style.display='none';return}}
   if(cur!==v)return;const t=document.createElement('track');Object.assign(t,{kind:'subtitles',srclang:'en',label:'English',src:capUrl});
   vid.append(t);t.track.addEventListener('cuechange',drawCue);showCC();t.addEventListener('load',showCC)}
-function load(t){loadNotes();vid.src=small&&cur.small?cur.small:cur.src;document.getElementById('qual').textContent=small?'Small':'HD';
+function load(t){loadNotes();vid.src=small&&cur.small?cur.small:cur.src;document.getElementById('qual').textContent=small?'SD':'HD';
   loadCaptions(cur);
   vid.addEventListener('loadedmetadata',()=>{showRate();if(t>5&&t<vid.duration-10)vid.currentTime=t;vid.play().catch(()=>{})},{once:true})}
 // scenes as chapters: a picker that follows the playhead and jumps on a pick
@@ -254,7 +257,7 @@ async function saveNote(){const text=ntext.value.trim();if(!text||!cur)return;
   if(SITE){if(!await SITE.addNote(cur.id,noteT,text))return}else
   await fetch('/api/notes',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:cur.id,t:noteT,text})});
   nform.classList.remove('on');loadNotes()}
-document.getElementById('nbtn').onclick=startNote;
+document.getElementById('nbtn').onclick=startNote;document.getElementById('nadd').onclick=startNote;
 document.getElementById('ntog').onclick=()=>notesEl.classList.toggle('on');
 document.getElementById('nclose').onclick=()=>notesEl.classList.remove('on');
 document.getElementById('nsave').onclick=saveNote;
